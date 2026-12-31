@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>CTĐS Quest: ôn Cấu trúc đại số</title>
-<meta name="claude:search" content="Trang ôn Cấu trúc đại số bằng tiếng Việt, đủ 11 bài: phép toán hai ngôi, nhóm, nhóm con, nhóm xyclic, lớp ghép, nhóm thương, đồng cấu nhóm, vành, iđêan, đồng cấu vành, miền nguyên và trường. Mỗi bài có xưởng thao tác, chứng minh theo trạm, câu hỏi sinh ngẫu nhiên, điền khuyết định nghĩa và định lý, bài viết tự chấm và bảng so ba giáo trình. Có bảo tàng nhóm và vành. Bản đồ là mô hình 3D bên trong một lâu đài. Kiểu dáng quý tộc: đỏ rượu, vàng kim, giấy ngà.">
+<meta name="description" content="Trang ôn Cấu trúc đại số bằng tiếng Việt, đủ 11 bài: phép toán hai ngôi, nhóm, nhóm con, nhóm xyclic, lớp ghép, nhóm thương, đồng cấu nhóm, vành, iđêan, đồng cấu vành, miền nguyên và trường. Mỗi bài có xưởng thao tác, chứng minh theo trạm, câu hỏi sinh ngẫu nhiên, điền khuyết định nghĩa và định lý, bài viết tự chấm và thư viện tra cứu định nghĩa, định lý. Có bảo tàng nhóm và vành. Bản đồ là mô hình 3D bên trong một lâu đài. Kiểu dáng quý tộc: đỏ rượu, vàng kim, giấy ngà.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap">
 <style>
@@ -68,8 +68,8 @@ header .cb{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-to
 .bn{width:auto;margin:12px 0;border:1.500px solid var(--vang)}.bn th,.bn td{min-width:40px;padding:6px 10px;text-align:center;border:1px solid var(--line);font-weight:600;font-family:var(--ch)}.bn th{background:var(--mat)}
 .vt p+p{margin-top:8px}#ltHan p{margin:0}
 </style>
-<header><div class="in"><div class="bien"><svg class="huy" viewBox="0 0 120 132" aria-hidden="true"><g fill="none" stroke="#d9b566" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round"><path d="M38 30L34 10L48 20L60 4L72 20L86 10L82 30Z" fill="#d9b566"/><path d="M28 38H92V78C92 100 78 114 60 122C42 114 28 100 28 78Z" fill="#5f1730"/><path d="M34 44H86V78C86 96 74 108 60 115C46 108 34 96 34 78Z" stroke-width="1"/><path d="M60 54L42 86H78Z"/><path d="M60 48V96M36 90L69 70M84 90L51 70" stroke-width="1" stroke-dasharray="3 3"/><path d="M20 52C4 70 6 100 32 120M14 62C6 58 4 52 6 46M10 76C2 74 -2 68 -2 60M12 92C4 92 -2 88 -4 80M20 106C12 108 6 106 0 100M100 52C116 70 114 100 88 120M106 62C114 58 116 52 114 46M110 76C118 74 122 68 122 60M108 92C116 92 122 88 124 80M100 106C108 108 114 106 120 100" stroke-width="2"/></g><g fill="#d9b566"><circle cx="60" cy="54" r="4"/><circle cx="42" cy="86" r="4"/><circle cx="78" cy="86" r="4"/></g></svg><div><p>CTĐS Quest</p><small>Ôn Cấu trúc đại số theo sách cô Thủy. Đủ 11 bài, từ phép toán hai ngôi tới trường các thương.</small></div></div>
-<label class="cb" for="chonBai">Bài đang học<select id="chonBai"></select></label><nav aria-label="Các phòng"><a href="#lau-dai">Lâu đài</a><a href="#xuong">Xưởng</a><a href="#duong-di">Đường đi</a><a href="#ban-tinh">Bàn tính</a><a href="#ly-thuyet">Lý thuyết</a><a href="#phong-viet">Phòng viết</a><span>Sảnh</span><a href="#bao-tang">Bảo tàng</a><a href="#ba-sach">Thư viện</a></nav></div></header>
+<header><div class="in"><div class="bien"><svg class="huy" viewBox="0 0 120 132" aria-hidden="true"><g fill="none" stroke="#d9b566" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round"><path d="M38 30L34 10L48 20L60 4L72 20L86 10L82 30Z" fill="#d9b566"/><path d="M28 38H92V78C92 100 78 114 60 122C42 114 28 100 28 78Z" fill="#5f1730"/><path d="M34 44H86V78C86 96 74 108 60 115C46 108 34 96 34 78Z" stroke-width="1"/><path d="M60 54L42 86H78Z"/><path d="M60 48V96M36 90L69 70M84 90L51 70" stroke-width="1" stroke-dasharray="3 3"/><path d="M20 52C4 70 6 100 32 120M14 62C6 58 4 52 6 46M10 76C2 74 -2 68 -2 60M12 92C4 92 -2 88 -4 80M20 106C12 108 6 106 0 100M100 52C116 70 114 100 88 120M106 62C114 58 116 52 114 46M110 76C118 74 122 68 122 60M108 92C116 92 122 88 124 80M100 106C108 108 114 106 120 100" stroke-width="2"/></g><g fill="#d9b566"><circle cx="60" cy="54" r="4"/><circle cx="42" cy="86" r="4"/><circle cx="78" cy="86" r="4"/></g></svg><div><p>CTĐS Quest</p></div></div>
+<label class="cb" for="chonBai">Bài đang học<select id="chonBai"></select></label><nav aria-label="Các phòng"><a href="#lau-dai">Lâu đài</a><a href="#xuong">Xưởng</a><a href="#duong-di">Đường đi</a><a href="#ban-tinh">Bàn tính</a><a href="#ly-thuyet">Lý thuyết</a><a href="#phong-viet">Phòng viết</a><span>Sảnh</span><a href="#bao-tang">Bảo tàng</a><a href="#tra-cuu">Thư viện</a></nav></div></header>
 <main>
 <style>
 .ld{position:relative;height:min(56.250vw,86vh);background:#17110d;border-bottom:3px solid #d9b566;overflow:hidden;contain:strict}@media(max-aspect-ratio:1/1){.ld{height:64vh}}
@@ -90,7 +90,7 @@ header .cb{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-to
 <p class="tb" data-tb></p><h1 id="xuTen"></h1>
 <p class="lead" id="xuLead"></p><div class="xk gap" id="xuKhung"></div>
 <h3 class="gap2">Thử thách trong xưởng</h3><ul class="nv gap" id="nv"></ul></div>
-<div class="mat"><div class="in"><h2>Định nghĩa theo sách cô Thủy</h2>
+<div class="mat"><div class="in"><h2>Định nghĩa và định lý cần dùng</h2>
 <div class="the dn gap" id="dnDs"></div>
 <p class="lead gap" id="dnGhi"></p></div></div>
 </section>
@@ -98,12 +98,12 @@ header .cb{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-to
 <p class="lead">Mỗi trạm chọn một bước đi. Chọn sai thì biết sai ở đâu, chọn thiếu thì biết còn thiếu gì.</p>
 <div class="row gap" id="dgChon" role="group" aria-label="Chọn chứng minh"></div><div class="the gap" id="dgLead"></div><div id="duong" class="gap" aria-live="polite"></div></div></section>
 <section id="ban-tinh"><div class="in"><p class="tb" data-tb></p><h2>Bàn tính</h2>
-<p class="lead">Đề sinh ngẫu nhiên, làm bao nhiêu lần cũng được. Tính ra giấy rồi mới trả lời.<span id="btPT"> Tích phép thế tính từ phải sang trái như trong sách.</span></p>
+<p class="lead">Đề sinh ngẫu nhiên, làm bao nhiêu lần cũng được. Tính ra giấy rồi mới trả lời.<span id="btPT"> Tích phép thế tính từ phải sang trái.</span></p>
 <div class="row gap kieu" id="btKieu" role="group" aria-label="Loại câu"></div>
 <div class="the gap"><p class="dem de" id="de"></p><div class="gap" id="chonPT"></div>
 <div class="row gap"><button class="btn main" id="cham">Chấm</button><button class="btn" id="btXem" hidden>Xem lời giải</button><button class="btn" id="moi">Đề khác</button></div><div class="kq" id="kq" aria-live="polite"></div></div><p class="lead gap" id="chuoi"></p></div></section>
 <section id="ly-thuyet"><div class="in"><p class="tb" data-tb></p><h2>Phòng lý thuyết</h2>
-<p class="lead">Học thuộc phát biểu trong sách theo hai nấc: điền khuyết cho chắc từng chữ, rồi phát biểu trọn như câu lý thuyết khi đi thi.</p>
+<p class="lead">Học thuộc phát biểu theo hai nấc: điền khuyết cho chắc từng chữ, rồi phát biểu trọn như câu lý thuyết khi đi thi.</p>
 <div class="the mat gap" id="ltHan" hidden></div>
 <p class="gap" id="ltTien"></p><div class="ltm gap" id="ltMuc"></div>
 <div class="row gap"><button class="btn" id="ltDien">Điền khuyết</button><button class="btn" id="ltTron">Phát biểu trọn</button></div><div class="the gap" id="ltThe"></div></div></section>
@@ -122,13 +122,12 @@ header .cb{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-to
 </div>
 <div class="tuong"><div class="in"><p id="btDem"></p><div class="bt gap" id="btDs"></div></div></div>
 <div class="mat"><div class="in"><h2 id="snTen"></h2><p class="lead" id="snLead"></p><div class="bt gap" id="snDs"></div></div></div></section>
-<section id="ba-sach"><div class="in"><h2 id="tvTen">Thư viện</h2>
-<p class="lead">Định nghĩa, số hiệu và cách viết bài theo sách cô Thủy. Hai sách kia dùng để hiểu thêm và lấy thêm bài.</p>
+<section id="tra-cuu"><div class="in"><h2 id="tvTen">Thư viện</h2>
+<p class="lead">Tra cứu trọn phát biểu các định nghĩa, định lý, mệnh đề và hệ quả của từng bài.</p>
 <p class="gap"><a data-lg target="_blank" rel="noopener"></a></p>
 <div class="di gap" id="tvChon" role="group" aria-label="Chọn bài" style="margin-bottom:0"></div>
-<table class="stack gap"><thead><tr><th scope="col">Mục</th><th scope="col">Cô Thủy</th><th scope="col">Thầy Khánh</th><th scope="col">Brešar</th></tr></thead><tbody id="sach"></tbody></table></div></section>
+<div class="gap" id="traCuu"></div></div></section>
 </main>
-<footer><div class="in"><p class="lead">Trang ôn tập cá nhân, không phải trang chính thức của khoa hay trường. Phát biểu theo sách cô Thủy; câu hỏi, lời giải và barem do Claude soạn, chưa có người duyệt.</p></div></footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="bai/chung.js"></script>
 <script src="bai/b01.js"></script>
@@ -152,9 +151,9 @@ const theoNguoi=(()=>{
 const MO=BAI.map(b=>b[0]),ld=$('ld');
 function theLD(n){theLD.n=n;let h;const tat=moiLT(),on=tat.filter(denHan).length,o5=(n,t,m)=>['xuong','duong-di','ban-tinh','ly-thuyet','phong-viet'].map((q,i)=>`<a href="#${q}-${n}"><b>${i+1}. ${TENP[q]}</b>${m[i]}</a>`).join('');
  if(n==='bt')h=`<h2>Bảo tàng</h2><p class="gap">Khu nhóm có ${BT.length} hiện vật, khu vành và trường có ${VB.length} hiện vật, lấy từ ví dụ và bài tập.</p><a class="btn main gap" href="#bao-tang">Vào Bảo tàng</a>`;
- else if(n==='tv')h=`<h2>Thư viện</h2><p class="gap">Sách cô Thủy, thầy Khánh và Brešar đặt cạnh nhau, theo từng bài.</p><a class="btn main gap" href="#ba-sach-${bai}">Vào Thư viện</a>`;
+ else if(n==='tv')h=`<h2>Thư viện</h2><p class="gap">Tra cứu định nghĩa và định lý của cả 11 bài.</p><a class="btn main gap" href="#tra-cuu-${bai}">Vào Thư viện</a>`;
  else if(n==='dh')h=`<h2>Đồng hồ ôn tập</h2><p class="gap">Đang thuộc ${tat.filter(x=>thuoc(x.id)).length}/${tat.length} định nghĩa, định lý của cả 11 bài. ${on?`Có ${on} mục đến hạn ôn.`:'Chưa có mục nào đến hạn ôn.'}</p><a class="btn main gap" href="#ly-thuyet">Vào Phòng lý thuyết</a>`;
- else if(n){const[,t,,nd]=BAI[n-1],b=CTDS[n];h=`<h2>Bài ${n}. ${t}</h2><p class="gap">Sách cô Thủy ${soTrang(n)}. Nội dung: ${nd}.</p><div class="the5">${o5(n,t,[b.xuong.ten,b.duong.length+' chứng minh',b.bt.length+' loại câu',`thuộc ${b.lt.filter(x=>thuoc(x.id)).length}/${b.lt.length} mục`,b.viet.length+' đề có barem'])}</div>`}
+ else if(n){const[,t,,nd]=BAI[n-1],b=CTDS[n];h=`<h2>Bài ${n}. ${t}</h2><p class="gap">Nội dung: ${nd}.</p><div class="the5">${o5(n,t,[b.xuong.ten,b.duong.length+' chứng minh',b.bt.length+' loại câu',`thuộc ${b.lt.filter(x=>thuoc(x.id)).length}/${b.lt.length} mục`,b.viet.length+' đề có barem'])}</div>`}
  else h='<h2>Chào mừng tới lâu đài</h2><p class="gap">Dưới sảnh có Bảo tàng, Thư viện và Đồng hồ ôn tập lớn trên chiếu nghỉ cầu thang. Lên nữa là tầng 1 với 11 phòng, mỗi phòng một bài, đi vòng quanh sảnh theo chiều kim đồng hồ. Cả 11 phòng đều mở.</p>';
  $('ldThe').innerHTML=h}
 $('ldDi').innerHTML=BAI.map(([n,t])=>`<button class="btn" data-n="${n}" aria-label="Bài ${n}: ${t}">${n}</button>`).join('')+[['bt','Bảo tàng'],['tv','Thư viện'],['dh','Đồng hồ']].map(([n,t])=>`<button class="btn" data-n="${n}">${t}</button>`).join('');
@@ -171,7 +170,7 @@ const TEN=['Phép toán','Nhóm','Nhóm con','Nhóm xyclic','Lớp ghép','Nhóm
 const KHIEN='<svg viewBox="0 0 40 48" aria-hidden="true"><path class="k1" d="M20 1C14 5 8 6 2 5v20c0 11 8 17 18 22 10-5 18-11 18-22V5C32 6 26 5 20 1z"/><path class="k2" d="M20 5C15 8 10 9 6 8.6V25c0 8.5 6 13.5 14 17.6C28 38.5 34 33.5 34 25V8.6C30 9 25 8 20 5z"/></svg>';
 const hh=[];for(const k in NOI){const n=+k,b=document.createElement('button');b.type='button';b.tabIndex=-1;b.dataset.n=k;b.className='hh '+(n?MO.includes(n)?'dang-mo':'khoa':'sanh');b.innerHTML=n?KHIEN+`<b>${n}</b><i>${TEN[n-1]}</i>`:{bt:'Bảo tàng',tv:'Thư viện',dh:'Đồng hồ ôn tập'}[k];b.setAttribute('aria-label',n?`Bài ${n}: ${BAI[n-1][1]}${MO.includes(n)?'':' (còn khóa)'}`:b.textContent);b.hidden=true;ld.append(b);hh.push([b,NOI[k][0]])}
 [['Nhóm',[-11.3,6.6,11.3]],['Thương và đồng cấu',[0,16.5,13.9]],['Vành và trường',[11.3,6.6,11.3]]].forEach(([t,p])=>{const b=document.createElement('span');b.className='hh canh';b.textContent=t;b.hidden=true;ld.append(b);hh.push([b,p])});
-const bang=n=>{const[t,l]=n==='bt'?['Bảo tàng',[['bao-tang','Vào Bảo tàng']]]:n==='tv'?['Thư viện',[['ba-sach-'+bai,'Vào Thư viện']]]:n==='dh'?['Đồng hồ ôn tập',[['ly-thuyet','Vào Phòng lý thuyết']]]:[`Bài ${n}. ${BAI[n-1][1]}`,Object.entries(TENP).map(([h,c])=>[h+'-'+n,c])];
+const bang=n=>{const[t,l]=n==='bt'?['Bảo tàng',[['bao-tang','Vào Bảo tàng']]]:n==='tv'?['Thư viện',[['tra-cuu-'+bai,'Vào Thư viện']]]:n==='dh'?['Đồng hồ ôn tập',[['ly-thuyet','Vào Phòng lý thuyết']]]:[`Bài ${n}. ${BAI[n-1][1]}`,Object.entries(TENP).map(([h,c])=>[h+'-'+n,c])];
  $('ldO').innerHTML=`<b>${t}</b>`+(l.length?`<div>${l.map(([h,c])=>`<a href="#${h}">${c}</a>`).join('')}</div>`:'Phòng còn khóa, bài này đang được dựng.')+'<button type="button" aria-label="Đóng">×</button>';$('ldO').hidden=false};
 $('ldO').onclick=e=>{if(e.target.tagName==='BUTTON')$('ldO').hidden=true};
 const danhDau=n=>{$('ldDi').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.n===String(n)));hh.forEach(([b])=>b.classList.toggle('chon',b.dataset.n===String(n)))};

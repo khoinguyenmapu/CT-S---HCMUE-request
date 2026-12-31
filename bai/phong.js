@@ -1,7 +1,6 @@
 /* Các phòng học: đổi nội dung theo bài đang chọn. Nội dung từng bài nằm ở b01.js … b11.js */
 const NGAY=864e5,HEN=[0,1,2,4,7],lt=nho.lt??={},xong=nho.xong??={};
 const BAI=[[1,'Phép toán hai ngôi',11,'kết hợp, giao hoán, phần tử trung hòa, phần tử đối xứng'],[2,'Nhóm',17,'nửa nhóm, vị nhóm, nhóm, hai tiêu chuẩn nhóm'],[3,'Nhóm con',25,'tiêu chuẩn nhóm con, nhóm con sinh bởi một tập hợp'],[4,'Nhóm xyclic. Cấp của một phần tử',32,'lũy thừa nguyên, cấp, phần tử sinh'],[5,'Lớp ghép theo nhóm con',40,'lớp ghép, tập thương, định lý Lagrange'],[6,'Nhóm con chuẩn tắc. Nhóm thương',46,'tiêu chuẩn chuẩn tắc, nhóm thương'],[7,'Đồng cấu nhóm',51,'hạt nhân, ảnh, định lý Noether'],[8,'Vành và vành con',63,'vành, trường, tiêu chuẩn vành con'],[9,'Iđêan và vành thương',71,'iđêan, iđêan sinh bởi một tập, vành thương'],[10,'Đồng cấu vành',79,'hạt nhân, ảnh, định lý Noether cho vành'],[11,'Miền nguyên và trường',86,'ước của 0, trường con, trường các thương']];
-const TRANGC=[0,16,24,31,39,45,50,62,70,78,85,94],soTrang=n=>`§${n}, tr. ${BAI[n-1][2]}–${TRANGC[n]}`;
 let bai=CTDS[nho.bai]?nho.bai:5,B_=CTDS[bai];
 const moiLT=()=>Object.values(CTDS).flatMap(b=>b.lt),thuoc=i=>lt[i]?.h>Date.now(),denHan=x=>lt[x.id]?.b&&!thuoc(x.id);
 
@@ -49,7 +48,7 @@ function veLT(foc){const m=LT[lm],het=lf.filter(x=>x!==undefined).length===m.tr.
  if(lc==='dien'){
   h+=`<div class="pb gap">${dayP(i=>`<button class="tr ${lg&&lf[i]!==undefined?(saiO[i]?'hong':'dung'):''}" data-o="${i}" aria-pressed="${!xongL&&i===la}" aria-label="Chỗ trống ${i+1}${lf[i]?': '+lf[i]:''}">${lf[i]!==undefined?M(lf[i]):'…'}</button>`)}</div>`;
   if(lg)h+=m.tr.map((t,i)=>saiO[i]?`<p class="vi"><b>${M(lf[i])}:</b> ${M(t.slice(1).find(x=>x[0]===lf[i])[1])}</p>`:'').join('');
-  h+=xongL?`<p class="gap"><b>Đúng cả.</b> Xem lại trong sách: ${m.tg?'trang '+m.tg:soTrang(bai)}.</p>${phu(m)}<div class="row gap"><button class="btn main" data-v="tron">Thử phát biểu trọn</button><button class="btn" data-v="sau">Mục sau</button></div>`:lg&&saiO.some(Boolean)?`<button class="btn main gap" data-v="sua">Sửa chỗ sai</button>`:`<div class="cc" role="group" aria-label="Chọn cho chỗ trống ${la+1}">${lo[la].map((x,j)=>`<button data-c="${j}">${M(x)}</button>`).join('')}</div><button class="btn main gap" data-v="cham" ${het?'':'disabled'}>Chấm</button>`;
+  h+=xongL?`<p class="gap"><b>Đúng cả.</b></p>${phu(m)}<div class="row gap"><button class="btn main" data-v="tron">Thử phát biểu trọn</button><button class="btn" data-v="sau">Mục sau</button></div>`:lg&&saiO.some(Boolean)?`<button class="btn main gap" data-v="sua">Sửa chỗ sai</button>`:`<div class="cc" role="group" aria-label="Chọn cho chỗ trống ${la+1}">${lo[la].map((x,j)=>`<button data-c="${j}">${M(x)}</button>`).join('')}</div><button class="btn main gap" data-v="cham" ${het?'':'disabled'}>Chấm</button>`;
  }else if(!lx)h+=`<p class="gap">Viết trọn phát biểu ra giấy, đủ giả thiết và kết luận. Viết xong mới mở.</p><button class="btn main gap" data-v="mo">Mở phát biểu</button>`;
  else h+=`<div class="pb gap" style="line-height:1.8">${dayP(i=>`<b>${M(m.tr[i][0])}</b>`)}</div>${phu(m)}<p class="gap">Bài của bạn có đủ các ý này không? Chỉ xét ý toán, không cần trùng từng chữ. Dòng ghi Hệ quả thì không bắt buộc.</p><div class="brm">${m.y.map((y,i)=>`<label for="y${i}"><input type="checkbox" id="y${i}"><span>${M(y)}</span></label>`).join('')}</div><button class="btn main gap" data-v="ghi">Ghi kết quả</button><p class="gap" id="ltKq" aria-live="polite"></p>`;
  $('ltThe').innerHTML=h;if(foc)$('ltThe').querySelector(foc)?.focus({preventScroll:true})}
@@ -77,15 +76,14 @@ let vm=0;const veViet=()=>{const v=B_.viet[vm],p=x=>String(x).replace('.',',');$
 $('vtChon').onclick=e=>{const i=e.target.dataset.i;if(i){vm=+i;veViet()}};
 
 /* ---------- Thư viện ---------- */
-const cot=['','Cô Thủy','Thầy Khánh','Brešar'];
-const veSach=()=>{$('tvTen').textContent=`Thư viện: ba sách nói gì về bài ${bai}`;$('tvChon').innerHTML=BAI.map(([n,t])=>`<button class="btn" data-n="${n}" aria-pressed="${n===bai}" aria-label="Bài ${n}: ${t}">${n}</button>`).join('');$('sach').innerHTML=B_.sach.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${cot[i]}">${M(c)}</td>`).join('')}</tr>`).join('')};
-$('tvChon').onclick=e=>{const n=e.target.dataset.n;if(n)location.hash='ba-sach-'+n};
+const veSach=()=>{$('tvTen').textContent=`Thư viện: định nghĩa và định lý bài ${bai}`;$('tvChon').innerHTML=BAI.map(([n,t])=>`<button class="btn" data-n="${n}" aria-pressed="${n===bai}" aria-label="Bài ${n}: ${t}">${n}</button>`).join('');$('traCuu').innerHTML=B_.lt.map(m=>`<div class="the gap"><h3>${m.ten}</h3>${m.pb.map(p=>`<p class="gap">${M(p).replace(/\{(\d)\}/g,(_,i)=>`<b>${M(m.tr[+i][0])}</b>`)}</p>`).join('')}${phu(m)}</div>`).join('')};
+$('tvChon').onclick=e=>{const n=e.target.dataset.n;if(n)location.hash='tra-cuu-'+n};
 
 /* ---------- Đổi bài ---------- */
 const TENP={xuong:'Xưởng','duong-di':'Đường đi','ban-tinh':'Bàn tính','ly-thuyet':'Lý thuyết','phong-viet':'Phòng viết'};
-/* Tệp lời giải 140 bài tập trong sách cô Thủy; LGT là trang bắt đầu của từng bài */
+/* Tệp lời giải 140 bài tập; LGT là trang bắt đầu của từng bài */
 const LG='https://khoinguyenmapu.github.io/CT-S---HCMUE-request/loi-giai-bai-tap.pdf',LGT=[2,5,9,13,16,19,21,26,29,33,36];
-const veDau=()=>{document.querySelectorAll('[data-lg]').forEach(x=>{x.href=LG+'#page='+LGT[bai-1];x.textContent=`Lời giải mọi bài tập của bài ${bai} trong sách (PDF, trang ${LGT[bai-1]})`});$('btPT').hidden=bai>7;$('chonBai').value=bai;document.querySelectorAll('[data-tb]').forEach(x=>x.textContent=`Bài ${bai}. ${BAI[bai-1][1]}`)};
+const veDau=()=>{document.querySelectorAll('[data-lg]').forEach(x=>{x.href=LG+'#page='+LGT[bai-1];x.textContent=`Lời giải các bài tập của bài ${bai} (PDF, trang ${LGT[bai-1]})`});$('btPT').hidden=bai>7;$('chonBai').value=bai;document.querySelectorAll('[data-tb]').forEach(x=>x.textContent=`Bài ${bai}. ${BAI[bai-1][1]}`)};
 function datBai(n){if(!CTDS[n])return;bai=n;B_=CTDS[n];nho.bai=n;luu();LT=B_.lt;lm=0;lc='dien';vm=0;bk=-1;chuoi=0;cau=null;veDau();veXuong();datDuong(0);deMoi();ghiChuoi();lai();veLT();veOnHet();veViet();veSach()}
 $('chonBai').innerHTML=BAI.map(([n,t])=>`<option value="${n}">Bài ${n}. ${t}</option>`).join('');
-$('chonBai').onchange=e=>{const n=+e.target.value,h=location.hash.slice(1).replace(/-\d+$/,'');if(TENP[h]||h==='ba-sach')location.hash=h+'-'+n;else{datBai(n);location.hash='xuong-'+n}};
+$('chonBai').onchange=e=>{const n=+e.target.value,h=location.hash.slice(1).replace(/-\d+$/,'');if(TENP[h]||h==='tra-cuu')location.hash=h+'-'+n;else{datBai(n);location.hash='xuong-'+n}};
