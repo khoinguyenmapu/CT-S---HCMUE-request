@@ -58,7 +58,7 @@ table{width:100%;border-collapse:collapse}th{font-family:var(--td)}th,td{text-al
 /* Mười một bài */
 sub{font-size:.72em;line-height:0}
 header .cb{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:14px;color:#ecd08c;font-family:var(--td)}.cb select{min-height:44px;max-width:100%;padding:6px 12px;border:1px solid #d9b566;border-radius:2px;background:#38101b;color:#fbf0d4;font:600 17px var(--ch)}
-.tb{color:var(--go);font-weight:600;margin-bottom:4px}[data-lg]{color:var(--go);font-weight:600}.gap2{margin-top:34px}.nv li.moi{box-shadow:0 0 0 3px color-mix(in srgb,var(--ok) 45%,transparent)}
+.tb{color:var(--go);font-weight:600;margin-bottom:4px}[data-lg],[data-bs],[data-de]{color:var(--go);font-weight:600}.gap2{margin-top:34px}.nv li.moi{box-shadow:0 0 0 3px color-mix(in srgb,var(--ok) 45%,transparent)}
 .deu{grid-template-rows:auto;grid-template-columns:repeat(2,minmax(0,1fr))}.deu>:nth-child(2){grid-row:auto}@media(max-width:860px){.deu{grid-template-columns:minmax(0,1fr)}}
 .cay.co{gap:2px;background:#7d5a1c}.cay.co>*{display:grid;place-items:center;border-radius:0;color:#2a1418;font-weight:700;font-size:clamp(13px,2vw,20px)}.cay.co span{background:#f3e6c8}.cay.co button:disabled{opacity:1;cursor:default}.cay.co .sai{box-shadow:inset 0 0 0 4px #b3261e}.cay.co .tS{background:#8fc3a6}.cay.co .dau{background:#f3e6c8;text-decoration:underline;text-underline-offset:3px}.cay.co .dau.tS{background:#8fc3a6}.cay.co .dau[aria-pressed=true]{box-shadow:inset 0 0 0 3px #4a0f20}
 .chu{min-width:52px;font-size:20px}.den{list-style:none;margin:0;padding:0;display:grid;gap:10px;align-content:start}.den li{padding:10px 14px;border-left:4px solid var(--line);background:var(--panel)}.den li.sang{border-color:var(--ok)}.den li.sang b{color:var(--ok)}
@@ -109,7 +109,7 @@ header .cb{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-to
 <div class="row gap"><button class="btn" id="ltDien">Điền khuyết</button><button class="btn" id="ltTron">Phát biểu trọn</button></div><div class="the gap" id="ltThe"></div></div></section>
 <section id="phong-viet"><div class="in"><p class="tb" data-tb></p><h2>Phòng viết</h2>
 <p class="lead">Viết trọn lời giải ra giấy rồi mới mở barem. Barem là đề xuất để tự chấm.</p>
-<p class="gap"><a data-lg target="_blank" rel="noopener"></a></p>
+<p class="gap"><a data-lg target="_blank" rel="noopener"></a></p><p><a data-bs target="_blank" rel="noopener"></a></p><p><a data-de target="_blank" rel="noopener"></a></p>
 <div class="row gap" id="vtChon" role="group" aria-label="Chọn đề"></div><div class="the gap vt" id="vtDe"></div>
 <button class="btn main gap" id="mo">Viết xong, mở barem</button>
 <div id="barem" hidden><div class="the brm" id="ds"></div><p class="dem" id="diem" aria-live="polite"></p>
@@ -124,7 +124,7 @@ header .cb{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-to
 <div class="mat"><div class="in"><h2 id="snTen"></h2><p class="lead" id="snLead"></p><div class="bt gap" id="snDs"></div></div></div></section>
 <section id="tra-cuu"><div class="in"><h2 id="tvTen">Thư viện</h2>
 <p class="lead">Tra cứu trọn phát biểu các định nghĩa, định lý, mệnh đề và hệ quả của từng bài.</p>
-<p class="gap"><a data-lg target="_blank" rel="noopener"></a></p>
+<p class="gap"><a data-lg target="_blank" rel="noopener"></a></p><p><a data-bs target="_blank" rel="noopener"></a></p>
 <div class="di gap" id="tvChon" role="group" aria-label="Chọn bài" style="margin-bottom:0"></div>
 <div class="gap" id="traCuu"></div></div></section>
 </main>
@@ -140,7 +140,7 @@ header .cb{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-to
 <script src="bai/b08.js"></script>
 <script src="bai/b09.js"></script>
 <script src="bai/b10.js"></script>
-<script src="bai/b11.js"></script>
+<script src="bai/b11.js"></script><script src="bai/bosung.js"></script>
 <script src="bai/xuong.js"></script>
 <script src="bai/phong.js"></script>
 <script src="bai/baotang.js"></script>

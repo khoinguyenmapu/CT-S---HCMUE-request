@@ -83,7 +83,9 @@ $('tvChon').onclick=e=>{const n=e.target.dataset.n;if(n)location.hash='tra-cuu-'
 const TENP={xuong:'Xưởng','duong-di':'Đường đi','ban-tinh':'Bàn tính','ly-thuyet':'Lý thuyết','phong-viet':'Phòng viết'};
 /* Tệp lời giải 140 bài tập; LGT là trang bắt đầu của từng bài */
 const LG='https://khoinguyenmapu.github.io/CT-S---HCMUE-request/loi-giai-bai-tap.pdf',LGT=[2,5,9,13,16,19,21,26,29,33,36];
-const veDau=()=>{document.querySelectorAll('[data-lg]').forEach(x=>{x.href=LG+'#page='+LGT[bai-1];x.textContent=`Lời giải các bài tập của bài ${bai} (PDF, trang ${LGT[bai-1]})`});$('btPT').hidden=bai>7;$('chonBai').value=bai;document.querySelectorAll('[data-tb]').forEach(x=>x.textContent=`Bài ${bai}. ${BAI[bai-1][1]}`)};
+/* Tệp 110 bài bổ sung và 4 đề luyện thi; BST, BSG là trang đầu của đề bài và của lời giải từng bài, BSD là trang đầu của phần đề luyện thi */
+const BS=LG.replace('loi-giai-bai-tap','bai-tap-bo-sung'),BST=[2,2,3,4,4,5,5,6,7,7,8],BSG=[11,12,14,15,17,18,19,21,23,24,26],BSD=9;
+const veDau=()=>{document.querySelectorAll('[data-lg]').forEach(x=>{x.href=LG+'#page='+LGT[bai-1];x.textContent=`Lời giải các bài tập của bài ${bai} (PDF, trang ${LGT[bai-1]})`});document.querySelectorAll('[data-bs]').forEach(x=>{x.href=BS+'#page='+BST[bai-1];x.textContent=`10 bài bổ sung của bài ${bai} (PDF, trang ${BST[bai-1]}; lời giải trang ${BSG[bai-1]})`});document.querySelectorAll('[data-de]').forEach(x=>{x.href=BS+'#page='+BSD;x.textContent=`4 đề luyện thi 90 phút, có thang điểm (PDF, trang ${BSD})`});$('btPT').hidden=bai>7;$('chonBai').value=bai;document.querySelectorAll('[data-tb]').forEach(x=>x.textContent=`Bài ${bai}. ${BAI[bai-1][1]}`)};
 function datBai(n){if(!CTDS[n])return;bai=n;B_=CTDS[n];nho.bai=n;luu();LT=B_.lt;lm=0;lc='dien';vm=0;bk=-1;chuoi=0;cau=null;veDau();veXuong();datDuong(0);deMoi();ghiChuoi();lai();veLT();veOnHet();veViet();veSach()}
 $('chonBai').innerHTML=BAI.map(([n,t])=>`<option value="${n}">Bài ${n}. ${t}</option>`).join('');
 $('chonBai').onchange=e=>{const n=+e.target.value,h=location.hash.slice(1).replace(/-\d+$/,'');if(TENP[h]||h==='tra-cuu')location.hash=h+'-'+n;else{datBai(n);location.hash='xuong-'+n}};
