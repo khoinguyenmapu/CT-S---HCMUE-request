@@ -41,7 +41,7 @@ const gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a),bcnn=(a,b)=>a/gcd(a,b)*b,mod=(a,n)=>((
 const tron=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const duoi=n=>String(n).replace(/\d/g,d=>'₀₁₂₃₄₅₆₇₈₉'[d]),mu=n=>String(n).replace(/[\d-]/g,d=>d==='-'?'⁻':'⁰¹²³⁴⁵⁶⁷⁸⁹'[d]),am=n=>String(n).replace('-','−');
 /* Ma trận viết (a b; c d) hiện thành hai hàng hai cột */
-const M=t=>String(t).replace(/([e0])_([A-Z])/g,'$1<sub>$2</sub>').replace(/\(([^\s;()]+) ([^\s;()]+); ([^\s;()]+) ([^\s;()]+)\)/g,(_,a,b,c,d)=>`<span class="mtr"><span>${a}</span><span>${b}</span><span>${c}</span><span>${d}</span></span>`);
+const M=t=>String(t).replace(/([e01])_([A-Z])/g,'$1<sub>$2</sub>').replace(/\(([^\s;()]+) ([^\s;()]+); ([^\s;()]+) ([^\s;()]+)\)/g,(_,a,b,c,d)=>`<span class="mtr"><span>${a}</span><span>${b}</span><span>${c}</span><span>${d}</span></span>`);
 /* Trạm trên Đường đi: D đúng, S sai, T đúng mà còn thiếu */
 const D=t=>({t,d:1}),S=(t,v,n='Sai.')=>({t,k:'hong',n,v}),T=(t,v,n='Đúng, nhưng còn thiếu.')=>({t,k:'thieu',n,v});
 /* Câu ở Bàn tính. so: điền số; mot: chọn một (đáp án đúng viết đầu tiên); chon: chọn mọi phần tử đúng; kho: lấy câu lần lượt trong một danh sách */

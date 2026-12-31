@@ -38,6 +38,8 @@ $('moi').onclick=deMoi;
 
 /* ---------- Lý thuyết ---------- */
 let LT=B_.lt,lm=0,lc='dien',lf=[],la=0,lg=0,lo=[],lx=0;
+/* gc: ghi chú ngoài phát biểu; td: cách nói tương đương */
+const phu=m=>(m.td?`<p class="gap"><b>Viết thế này cũng đúng:</b> ${m.td.map(M).join('; ')}.</p>`:'')+(m.gc?`<p class="lead gap"><b>Ghi chú.</b> ${M(m.gc)}</p>`:'');
 const lai=()=>{lf=[];la=0;lg=0;lx=0;lo=LT[lm].tr.map(t=>tron([t[0],...t.slice(1).map(x=>x[0])]))};
 function veLT(foc){const m=LT[lm],het=lf.filter(x=>x!==undefined).length===m.tr.length,saiO=m.tr.map((t,i)=>lg&&lf[i]!==undefined&&lf[i]!==t[0]),xongL=het&&lg&&!saiO.some(Boolean);
  $('ltTien').textContent=`Bài ${bai}: điền đúng ${LT.filter(x=>lt[x.id]?.d).length}/${LT.length}, đang thuộc ${LT.filter(x=>thuoc(x.id)).length}/${LT.length}, đến hạn ôn ${LT.filter(denHan).length}.`;
@@ -47,9 +49,9 @@ function veLT(foc){const m=LT[lm],het=lf.filter(x=>x!==undefined).length===m.tr.
  if(lc==='dien'){
   h+=`<div class="pb gap">${dayP(i=>`<button class="tr ${lg&&lf[i]!==undefined?(saiO[i]?'hong':'dung'):''}" data-o="${i}" aria-pressed="${!xongL&&i===la}" aria-label="Chỗ trống ${i+1}${lf[i]?': '+lf[i]:''}">${lf[i]!==undefined?M(lf[i]):'…'}</button>`)}</div>`;
   if(lg)h+=m.tr.map((t,i)=>saiO[i]?`<p class="vi"><b>${M(lf[i])}:</b> ${M(t.slice(1).find(x=>x[0]===lf[i])[1])}</p>`:'').join('');
-  h+=xongL?`<p class="gap"><b>Đúng cả.</b> Xem lại trong sách: ${m.tg?'trang '+m.tg:soTrang(bai)}.</p><div class="row gap"><button class="btn main" data-v="tron">Thử phát biểu trọn</button><button class="btn" data-v="sau">Mục sau</button></div>`:lg&&saiO.some(Boolean)?`<button class="btn main gap" data-v="sua">Sửa chỗ sai</button>`:`<div class="cc" role="group" aria-label="Chọn cho chỗ trống ${la+1}">${lo[la].map((x,j)=>`<button data-c="${j}">${M(x)}</button>`).join('')}</div><button class="btn main gap" data-v="cham" ${het?'':'disabled'}>Chấm</button>`;
+  h+=xongL?`<p class="gap"><b>Đúng cả.</b> Xem lại trong sách: ${m.tg?'trang '+m.tg:soTrang(bai)}.</p>${phu(m)}<div class="row gap"><button class="btn main" data-v="tron">Thử phát biểu trọn</button><button class="btn" data-v="sau">Mục sau</button></div>`:lg&&saiO.some(Boolean)?`<button class="btn main gap" data-v="sua">Sửa chỗ sai</button>`:`<div class="cc" role="group" aria-label="Chọn cho chỗ trống ${la+1}">${lo[la].map((x,j)=>`<button data-c="${j}">${M(x)}</button>`).join('')}</div><button class="btn main gap" data-v="cham" ${het?'':'disabled'}>Chấm</button>`;
  }else if(!lx)h+=`<p class="gap">Viết trọn phát biểu ra giấy, đủ giả thiết và kết luận. Viết xong mới mở.</p><button class="btn main gap" data-v="mo">Mở phát biểu</button>`;
- else h+=`<div class="pb gap" style="line-height:1.8">${dayP(i=>`<b>${M(m.tr[i][0])}</b>`)}</div><p class="gap">Bài của bạn có đủ các ý này không?</p><div class="brm">${m.y.map((y,i)=>`<label for="y${i}"><input type="checkbox" id="y${i}"><span>${M(y)}</span></label>`).join('')}</div><button class="btn main gap" data-v="ghi">Ghi kết quả</button><p class="gap" id="ltKq" aria-live="polite"></p>`;
+ else h+=`<div class="pb gap" style="line-height:1.8">${dayP(i=>`<b>${M(m.tr[i][0])}</b>`)}</div>${phu(m)}<p class="gap">Bài của bạn có đủ các ý này không? Chỉ xét ý toán, không cần trùng từng chữ. Dòng ghi Hệ quả thì không bắt buộc.</p><div class="brm">${m.y.map((y,i)=>`<label for="y${i}"><input type="checkbox" id="y${i}"><span>${M(y)}</span></label>`).join('')}</div><button class="btn main gap" data-v="ghi">Ghi kết quả</button><p class="gap" id="ltKq" aria-live="polite"></p>`;
  $('ltThe').innerHTML=h;if(foc)$('ltThe').querySelector(foc)?.focus({preventScroll:true})}
 $('ltMuc').onclick=e=>{const i=e.target.dataset.i;if(i){lm=+i;lai();veLT()}};
 $('ltDien').onclick=()=>{lc='dien';lai();veLT()};$('ltTron').onclick=()=>{lc='tron';lai();veLT()};
@@ -61,7 +63,7 @@ $('ltThe').onclick=e=>{const b=e.target.closest('button');if(!b)return;const m=L
  else if(v==='tron'){lc='tron';lai();veLT('.btn')}
  else if(v==='sau'){lm=(lm+1)%LT.length;lc='dien';lai();veLT('.tr')}
  else if(v==='mo'){lx=1;veLT('input')}
- else if(v==='ghi'){const th=m.y.filter((_,i)=>!$('y'+i).checked),s=lt[m.id]??={};s.b=th.length?0:Math.min((s.b||0)+1,4);s.h=Date.now()+HEN[s.b]*NGAY;if(th.length)s.d=0;luu();veLT();
+ else if(v==='ghi'){const th=m.y.filter((y,i)=>!y.startsWith('Hệ quả')&&!$('y'+i).checked),s=lt[m.id]??={};s.b=th.length?0:Math.min((s.b||0)+1,4);s.h=Date.now()+HEN[s.b]*NGAY;if(th.length)s.d=0;luu();veLT();
   $('ltThe').querySelector('.brm')?.remove();$('ltThe').querySelector('[data-v=ghi]').remove();$('ltKq').innerHTML=(th.length?`<b>Còn thiếu:</b> ${M(th.join('; '))}. Quay lại điền khuyết mục này một lượt.`:`<b>Đủ ý.</b> Hẹn ôn lại sau ${HEN[s.b]} ngày.`)+`<br><button class="btn main gap" data-v="${th.length?'lai':'sau'}">${th.length?'Điền khuyết lại':'Mục sau'}</button>`;veOnHet()}
  else if(v==='lai'){lc='dien';lai();veLT('.tr')}};
 /* Mục đến hạn của mọi bài */
