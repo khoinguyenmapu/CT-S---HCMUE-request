@@ -17,6 +17,7 @@ Trang tải mô hình bằng `fetch`, nên phải mở qua máy chủ web (GitHu
 - `index.html`: khung trang và mã của lâu đài
 - `bai/b01.js` … `bai/b11.js`: nội dung từng bài. `dn` định nghĩa, `xuong` thử thách, `lt` lý thuyết, `duong` chứng minh, `bt` câu ngẫu nhiên, `viet` đề viết và barem, `sach` bảng so ba sách
 - `bai/chung.js`: nhóm hữu hạn, hình vẽ, tiện ích; `bai/xuong.js`: 11 xưởng; `bai/phong.js`: luật chơi các phòng; `bai/baotang.js`: hiện vật trong Bảo tàng
+- `loi-giai-bai-tap.pdf`: lời giải 140 bài tập trong giáo trình của cô Thủy, do Claude soạn, chưa có người thẩm định toàn bộ. Nếu làm lại tệp này, sửa số trang `LGT` trong `bai/phong.js`
 - `lau-dai.json`, `anh-sang.webp`: mô hình lâu đài và ánh sáng tính sẵn
 - Các tệp `.webp` còn lại: bề mặt đá, gỗ, thảm, kính màu, vẽ bằng mã
 - `nguon/`: mã Python dựng mô hình bằng Blender (`bpy` 5.3), chạy lần lượt `tex.py`, `build2.py`, `nuong2.py 56 220 2560`, `dongho.py`, `xuat3.py`. Đường dẫn trong các tệp này đang trỏ tới `/home/claude/`, cần sửa lại khi chạy ở máy khác.

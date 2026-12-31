@@ -83,7 +83,9 @@ $('tvChon').onclick=e=>{const n=e.target.dataset.n;if(n)location.hash='ba-sach-'
 
 /* ---------- Đổi bài ---------- */
 const TENP={xuong:'Xưởng','duong-di':'Đường đi','ban-tinh':'Bàn tính','ly-thuyet':'Lý thuyết','phong-viet':'Phòng viết'};
-const veDau=()=>{$('btPT').hidden=bai>7;$('chonBai').value=bai;document.querySelectorAll('[data-tb]').forEach(x=>x.textContent=`Bài ${bai}. ${BAI[bai-1][1]}`)};
+/* Tệp lời giải 140 bài tập trong sách cô Thủy; LGT là trang bắt đầu của từng bài */
+const LG='https://khoinguyenmapu.github.io/CT-S---HCMUE-request/loi-giai-bai-tap.pdf',LGT=[2,5,9,13,16,19,21,26,29,33,36];
+const veDau=()=>{document.querySelectorAll('[data-lg]').forEach(x=>{x.href=LG+'#page='+LGT[bai-1];x.textContent=`Lời giải mọi bài tập của bài ${bai} trong sách (PDF, trang ${LGT[bai-1]})`});$('btPT').hidden=bai>7;$('chonBai').value=bai;document.querySelectorAll('[data-tb]').forEach(x=>x.textContent=`Bài ${bai}. ${BAI[bai-1][1]}`)};
 function datBai(n){if(!CTDS[n])return;bai=n;B_=CTDS[n];nho.bai=n;luu();LT=B_.lt;lm=0;lc='dien';vm=0;bk=-1;chuoi=0;cau=null;veDau();veXuong();datDuong(0);deMoi();ghiChuoi();lai();veLT();veOnHet();veViet();veSach()}
 $('chonBai').innerHTML=BAI.map(([n,t])=>`<option value="${n}">Bài ${n}. ${t}</option>`).join('');
 $('chonBai').onchange=e=>{const n=+e.target.value,h=location.hash.slice(1).replace(/-\d+$/,'');if(TENP[h]||h==='ba-sach')location.hash=h+'-'+n;else{datBai(n);location.hash='xuong-'+n}};
