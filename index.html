@@ -2,8 +2,8 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<title>CTĐS Quest bài 5</title>
-<meta name="claude:search" content="Bản chạy thử trang ôn Cấu trúc đại số bằng tiếng Việt, bài Lớp ghép theo nhóm con và định lý Lagrange. Người học chọn phần tử sinh và xem nhóm tự chia lớp ghép qua hình tam giác, hình vuông, tứ diện, đồng hồ; đi từng bước chứng minh; tính lớp ghép được chấm tự động; điền khuyết định lý; xem bảo tàng nhóm với tranh vector trong khung vàng; so ba giáo trình; tự chấm bài viết. Bản đồ là mô hình 3D nhìn chính diện của bên trong một lâu đài đá, có sảnh, cầu thang lớn rẽ hai nhánh và 11 phòng ở tầng 1. Kiểu dáng quý tộc: đỏ rượu, vàng kim, giấy ngà.">
+<title>CTĐS Quest: ôn Cấu trúc đại số</title>
+<meta name="claude:search" content="Trang ôn Cấu trúc đại số bằng tiếng Việt, đủ 11 bài: phép toán hai ngôi, nhóm, nhóm con, nhóm xyclic, lớp ghép, nhóm thương, đồng cấu nhóm, vành, iđêan, đồng cấu vành, miền nguyên và trường. Mỗi bài có xưởng thao tác, chứng minh theo trạm, câu hỏi sinh ngẫu nhiên, điền khuyết định nghĩa và định lý, bài viết tự chấm và bảng so ba giáo trình. Có bảo tàng nhóm và vành. Bản đồ là mô hình 3D bên trong một lâu đài. Kiểu dáng quý tộc: đỏ rượu, vàng kim, giấy ngà.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap">
 <style>
@@ -55,9 +55,21 @@ section>.in>h1,section>.in>h2,.mat>.in>h2{padding-bottom:14px;background:linear-
 table{width:100%;border-collapse:collapse}th{font-family:var(--td)}th,td{text-align:start;vertical-align:top;padding:14px 12px 14px 0;border-bottom:1.500px solid var(--line)}td:first-child{font-weight:700}
 @media(max-width:700px){.stack thead{display:none}.stack tr{display:block;padding:14px 0;border-bottom:1.500px solid var(--line)}.stack td{display:block;border:0;padding:3px 0}.stack td:not(:first-child)::before{content:attr(data-l) ": ";font-weight:600;color:var(--go)}}
 .brm{display:grid;gap:10px;margin-top:14px}.brm label{display:flex;gap:12px;align-items:flex-start;min-height:44px;cursor:pointer}.brm input{width:24px;height:24px;flex:none;accent-color:var(--go)}
+/* Mười một bài */
+sub{font-size:.72em;line-height:0}
+header .cb{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:14px;color:#ecd08c;font-family:var(--td)}.cb select{min-height:44px;max-width:100%;padding:6px 12px;border:1px solid #d9b566;border-radius:2px;background:#38101b;color:#fbf0d4;font:600 17px var(--ch)}
+.tb{color:var(--go);font-weight:600;margin-bottom:4px}.gap2{margin-top:34px}.nv li.moi{box-shadow:0 0 0 3px color-mix(in srgb,var(--ok) 45%,transparent)}
+.deu{grid-template-rows:auto;grid-template-columns:repeat(2,minmax(0,1fr))}.deu>:nth-child(2){grid-row:auto}@media(max-width:860px){.deu{grid-template-columns:minmax(0,1fr)}}
+.cay.co{gap:2px;background:#7d5a1c}.cay.co>*{display:grid;place-items:center;border-radius:0;color:#2a1418;font-weight:700;font-size:clamp(13px,2vw,20px)}.cay.co span{background:#f3e6c8}.cay.co button:disabled{opacity:1;cursor:default}.cay.co .sai{box-shadow:inset 0 0 0 4px #b3261e}.cay.co .tS{background:#8fc3a6}.cay.co .dau{background:#f3e6c8;text-decoration:underline;text-underline-offset:3px}.cay.co .dau.tS{background:#8fc3a6}.cay.co .dau[aria-pressed=true]{box-shadow:inset 0 0 0 3px #4a0f20}
+.chu{min-width:52px;font-size:20px}.den{list-style:none;margin:0;padding:0;display:grid;gap:10px;align-content:start}.den li{padding:10px 14px;border-left:4px solid var(--line);background:var(--panel)}.den li.sang{border-color:var(--ok)}.den li.sang b{color:var(--ok)}
+.trongH .hv{border-color:#2a1418;background:#ffffff80}.nhan{display:inline-block;padding:1px 10px;color:#2a1418;font-weight:700;border-radius:2px}.luoi rect[data-u]{cursor:pointer}
+.kieu .btn{padding:6px 14px;font-size:16.500px}.the .dem.de{margin-top:0;font-weight:600;line-height:1.7}.pt.dai{display:block;width:100%;max-width:760px;margin:8px 0;padding:10px 16px;text-align:left;line-height:1.5}.pt.dung{border-color:var(--ok);box-shadow:inset 0 0 0 1.500px var(--ok)}.pt.hong{border-color:var(--bad);text-decoration:line-through}.pt:disabled{cursor:default}
+.nhap{display:flex;flex-wrap:wrap;align-items:center;gap:12px;font-weight:600}.nhap input{min-height:46px;width:130px;padding:6px 12px;border:1.500px solid var(--ink);border-radius:2px;background:var(--panel);color:var(--ink);font:600 20px var(--ch)}
+.bn{width:auto;margin:12px 0;border:1.500px solid var(--vang)}.bn th,.bn td{min-width:40px;padding:6px 10px;text-align:center;border:1px solid var(--line);font-weight:600;font-family:var(--ch)}.bn th{background:var(--mat)}
+.vt p+p{margin-top:8px}#ltHan p{margin:0}
 </style>
-<header><div class="in"><div class="bien"><svg class="huy" viewBox="0 0 120 132" aria-hidden="true"><g fill="none" stroke="#d9b566" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round"><path d="M38 30L34 10L48 20L60 4L72 20L86 10L82 30Z" fill="#d9b566"/><path d="M28 38H92V78C92 100 78 114 60 122C42 114 28 100 28 78Z" fill="#5f1730"/><path d="M34 44H86V78C86 96 74 108 60 115C46 108 34 96 34 78Z" stroke-width="1"/><path d="M60 54L42 86H78Z"/><path d="M60 48V96M36 90L69 70M84 90L51 70" stroke-width="1" stroke-dasharray="3 3"/><path d="M20 52C4 70 6 100 32 120M14 62C6 58 4 52 6 46M10 76C2 74 -2 68 -2 60M12 92C4 92 -2 88 -4 80M20 106C12 108 6 106 0 100M100 52C116 70 114 100 88 120M106 62C114 58 116 52 114 46M110 76C118 74 122 68 122 60M108 92C116 92 122 88 124 80M100 106C108 108 114 106 120 100" stroke-width="2"/></g><g fill="#d9b566"><circle cx="60" cy="54" r="4"/><circle cx="42" cy="86" r="4"/><circle cx="78" cy="86" r="4"/></g></svg><div><p>CTĐS Quest</p><small>Ôn Cấu trúc đại số theo sách cô Thủy. Bản chạy thử, mới mở bài 5.</small></div></div>
-<nav aria-label="Các phòng"><a href="#lau-dai">Lâu đài</a><span>Bài 5</span><a href="#xuong">Xưởng</a><a href="#duong-di">Đường đi</a><a href="#ban-tinh">Bàn tính</a><a href="#ly-thuyet">Lý thuyết</a><a href="#phong-viet">Phòng viết</a><span>Sảnh</span><a href="#bao-tang">Bảo tàng</a><a href="#ba-sach">Thư viện</a></nav></div></header>
+<header><div class="in"><div class="bien"><svg class="huy" viewBox="0 0 120 132" aria-hidden="true"><g fill="none" stroke="#d9b566" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round"><path d="M38 30L34 10L48 20L60 4L72 20L86 10L82 30Z" fill="#d9b566"/><path d="M28 38H92V78C92 100 78 114 60 122C42 114 28 100 28 78Z" fill="#5f1730"/><path d="M34 44H86V78C86 96 74 108 60 115C46 108 34 96 34 78Z" stroke-width="1"/><path d="M60 54L42 86H78Z"/><path d="M60 48V96M36 90L69 70M84 90L51 70" stroke-width="1" stroke-dasharray="3 3"/><path d="M20 52C4 70 6 100 32 120M14 62C6 58 4 52 6 46M10 76C2 74 -2 68 -2 60M12 92C4 92 -2 88 -4 80M20 106C12 108 6 106 0 100M100 52C116 70 114 100 88 120M106 62C114 58 116 52 114 46M110 76C118 74 122 68 122 60M108 92C116 92 122 88 124 80M100 106C108 108 114 106 120 100" stroke-width="2"/></g><g fill="#d9b566"><circle cx="60" cy="54" r="4"/><circle cx="42" cy="86" r="4"/><circle cx="78" cy="86" r="4"/></g></svg><div><p>CTĐS Quest</p><small>Ôn Cấu trúc đại số theo sách cô Thủy. Đủ 11 bài, từ phép toán hai ngôi tới trường các thương.</small></div></div>
+<label class="cb" for="chonBai">Bài đang học<select id="chonBai"></select></label><nav aria-label="Các phòng"><a href="#lau-dai">Lâu đài</a><a href="#xuong">Xưởng</a><a href="#duong-di">Đường đi</a><a href="#ban-tinh">Bàn tính</a><a href="#ly-thuyet">Lý thuyết</a><a href="#phong-viet">Phòng viết</a><span>Sảnh</span><a href="#bao-tang">Bảo tàng</a><a href="#ba-sach">Thư viện</a></nav></div></header>
 <main>
 <style>
 .ld{position:relative;height:min(56.250vw,86vh);background:#17110d;border-bottom:3px solid #d9b566;overflow:hidden;contain:strict}@media(max-aspect-ratio:1/1){.ld{height:64vh}}
@@ -75,365 +87,73 @@ table{width:100%;border-collapse:collapse}th{font-family:var(--td)}th,td{text-al
 <section id="lau-dai"><div class="ld" id="ld"><canvas id="ldC" role="img" aria-label="Mô hình 3D bên trong lâu đài: cầu thang lớn trải thảm đỏ rẽ hai nhánh, Bảo tàng và Thư viện dưới sảnh, 11 phòng tầng 1 bao quanh. Dùng các nút bên dưới để đi tới từng phòng."></canvas><p class="ldt" id="ldT" role="status">Đang mở cổng lâu đài…</p><button class="ldv" id="ldVao" type="button" hidden></button><div class="ldo" id="ldO" hidden></div><div class="ldn"><button class="btn" id="ldCa" hidden>Về sảnh</button></div></div>
 <div class="in" style="padding-top:22px"><p class="lead" style="margin:0 0 12px">Bấm xuống sàn để nhân vật đi tới đó, hoặc dùng phím mũi tên hay W A S D (giữ Shift để chạy). Tới gần cửa thì bấm nút hiện trên đầu nhân vật để vào. Bấm thẳng vào cửa cũng được, hoặc chọn nhanh ở đây.</p><div class="di" id="ldDi" role="group" aria-label="Đi tới"></div><div class="the" id="ldThe" aria-live="polite"></div></div></section>
 <section id="xuong"><div class="in">
-<h1>Xưởng nhóm</h1>
-<p class="lead">Chạm các hình để chọn phần tử sinh. H là nhóm con sinh bởi chúng, và cả nhóm tự chia thành các lớp ghép theo H, mỗi lớp một màu.</p>
-<div class="row gap" id="chonG" role="group" aria-label="Chọn nhóm"></div><p class="lead" id="mtG"></p>
-<div class="hai">
-<div><div class="row"><button class="btn" id="trai">Lớp trái gH</button><button class="btn" id="phai">Lớp phải Hg</button><button class="btn" id="xoa">Bỏ chọn hết</button></div><div class="lops" id="lops"></div><p class="dem" id="dem"></p></div>
-<div><h3>Bảng Cayley, xếp theo lớp</h3><p class="lead">Mỗi ô x·y lấy màu của lớp chứa nó. Chạm một ô để xem phép tính.</p><div class="cay" id="cay"></div><p class="noi" id="noi" aria-live="polite"></p></div>
-<div><h3>Thử thách trong xưởng</h3><ul class="nv gap" id="nv"></ul></div>
-</div></div>
+<p class="tb" data-tb></p><h1 id="xuTen"></h1>
+<p class="lead" id="xuLead"></p><div class="xk gap" id="xuKhung"></div>
+<h3 class="gap2">Thử thách trong xưởng</h3><ul class="nv gap" id="nv"></ul></div>
 <div class="mat"><div class="in"><h2>Định nghĩa theo sách cô Thủy</h2>
-<div class="the dn gap"><p><b>Định nghĩa 5.1.</b> Cho nhóm G, nhóm con A và g ∈ G. Lớp ghép trái theo A đại diện bởi g là gA = {ga | a ∈ A}. Lớp ghép phải là Ag = {ag | a ∈ A}.</p><p><b>Ghi chú 5.6.</b> Tập thương G/A = {gA | g ∈ G}. Khi tập này hữu hạn, số phần tử của nó là chỉ số của A trong G, ký hiệu [G : A].</p><p><b>Định nghĩa 6.1</b> (dùng trước ở Xưởng). A là nhóm con chuẩn tắc của G nếu gA = Ag với mọi g ∈ G.</p></div>
-<p class="lead gap">Ở Xưởng và Bàn tính, nhóm con ghi là H, như Ví dụ 5.2 trong sách, để khỏi lẫn với nhóm A₄.</p></div></div>
+<div class="the dn gap" id="dnDs"></div>
+<p class="lead gap" id="dnGhi"></p></div></div>
 </section>
-<section id="duong-di"><div class="in"><h2>Đường đi: chứng minh định lý Lagrange</h2>
-<p class="lead">Định lý 5.9, trang 43. G là nhóm hữu hạn, A là nhóm con của G. Khi đó |G| = [G : A]·|A|.</p><div id="duong" class="gap" aria-live="polite"></div></div></section>
-<section id="ban-tinh"><div class="in"><h2>Bàn tính: máy chấm từng phần tử</h2>
-<p class="lead">Đề sinh ngẫu nhiên, làm bao nhiêu lần cũng được. Tính ra giấy, rồi chạm đúng các phần tử của lớp. Tích phép thế tính từ phải sang trái như trong sách.</p>
-<p class="dem" id="de"></p><div class="gap" id="chonPT"></div>
-<div class="row gap"><button class="btn main" id="cham">Chấm</button><button class="btn" id="moi">Đề khác</button><span id="chuoi"></span></div><div class="kq" id="kq" aria-live="polite"></div></div></section>
-<section id="ly-thuyet"><div class="in"><h2>Phòng lý thuyết</h2>
+<section id="duong-di"><div class="in"><p class="tb" data-tb></p><h2>Đường đi qua một chứng minh</h2>
+<p class="lead">Mỗi trạm chọn một bước đi. Chọn sai thì biết sai ở đâu, chọn thiếu thì biết còn thiếu gì.</p>
+<div class="row gap" id="dgChon" role="group" aria-label="Chọn chứng minh"></div><div class="the gap" id="dgLead"></div><div id="duong" class="gap" aria-live="polite"></div></div></section>
+<section id="ban-tinh"><div class="in"><p class="tb" data-tb></p><h2>Bàn tính</h2>
+<p class="lead">Đề sinh ngẫu nhiên, làm bao nhiêu lần cũng được. Tính ra giấy rồi mới trả lời.<span id="btPT"> Tích phép thế tính từ phải sang trái như trong sách.</span></p>
+<div class="row gap kieu" id="btKieu" role="group" aria-label="Loại câu"></div>
+<div class="the gap"><p class="dem de" id="de"></p><div class="gap" id="chonPT"></div>
+<div class="row gap"><button class="btn main" id="cham">Chấm</button><button class="btn" id="btXem" hidden>Xem lời giải</button><button class="btn" id="moi">Đề khác</button></div><div class="kq" id="kq" aria-live="polite"></div></div><p class="lead gap" id="chuoi"></p></div></section>
+<section id="ly-thuyet"><div class="in"><p class="tb" data-tb></p><h2>Phòng lý thuyết</h2>
 <p class="lead">Học thuộc phát biểu trong sách theo hai nấc: điền khuyết cho chắc từng chữ, rồi phát biểu trọn như câu lý thuyết khi đi thi.</p>
+<div class="the mat gap" id="ltHan" hidden></div>
 <p class="gap" id="ltTien"></p><div class="ltm gap" id="ltMuc"></div>
 <div class="row gap"><button class="btn" id="ltDien">Điền khuyết</button><button class="btn" id="ltTron">Phát biểu trọn</button></div><div class="the gap" id="ltThe"></div></div></section>
-<section id="bao-tang"><div class="in"><h2>Bảo tàng nhóm</h2>
-<p class="lead">Các nhóm được dựng trong ví dụ và bài tập, dùng chung cho cả 11 bài. Với nhóm ma trận, hình vẽ cho thấy ma trận biến hình vuông nét đứt thành hình nào. Chạm một hiện vật để xem.</p>
+<section id="phong-viet"><div class="in"><p class="tb" data-tb></p><h2>Phòng viết</h2>
+<p class="lead">Viết trọn lời giải ra giấy rồi mới mở barem. Barem là đề xuất để tự chấm.</p>
+<div class="row gap" id="vtChon" role="group" aria-label="Chọn đề"></div><div class="the gap vt" id="vtDe"></div>
+<button class="btn main gap" id="mo">Viết xong, mở barem</button>
+<div id="barem" hidden><div class="the brm" id="ds"></div><p class="dem" id="diem" aria-live="polite"></p>
+<div class="the gap"><h3>Lời giải</h3><div id="vtGiai"></div></div></div></div></section>
+<section id="bao-tang"><div class="in"><h2 id="btTen">Bảo tàng nhóm</h2>
+<div class="row gap" id="btKhu" role="group" aria-label="Chọn khu"><button class="btn" data-khu="n">Khu nhóm</button><button class="btn" data-khu="v">Khu vành và trường</button></div>
+<p class="lead gap" id="btLead"></p>
 <div class="loc gap"><label for="btLoai">Gian<select id="btLoai"></select></label><label for="btCo">Có tính chất<select id="btCo"></select></label><label for="btKo">Không có tính chất<select id="btKo"></select></label></div>
-<div class="the gap"><p><b>Đố:</b> <span id="doDe">tìm nhanh một nhóm làm phản ví dụ.</span></p><div class="row gap"><button class="btn" id="doMoi">Ra câu đố</button><button class="btn" id="doThoi" hidden>Dừng đố</button></div><p id="doKq" aria-live="polite"></p></div>
+<div class="the gap"><p><b>Đố:</b> <span id="doDe"></span></p><div class="row gap"><button class="btn" id="doMoi">Ra câu đố</button><button class="btn" id="doThoi" hidden>Dừng đố</button></div><p id="doKq" aria-live="polite"></p></div>
 </div>
 <div class="tuong"><div class="in"><p id="btDem"></p><div class="bt gap" id="btDs"></div></div></div>
-<div class="mat"><div class="in"><h2>Suýt là nhóm</h2><p class="lead">Xét lần lượt kết hợp, đơn vị, nghịch đảo. Tiên đề nào hỏng đầu tiên?</p><div class="bt gap" id="snDs"></div></div></div></section>
-<section id="ba-sach"><div class="in"><h2>Thư viện: ba sách nói gì về bài 5</h2>
+<div class="mat"><div class="in"><h2 id="snTen"></h2><p class="lead" id="snLead"></p><div class="bt gap" id="snDs"></div></div></div></section>
+<section id="ba-sach"><div class="in"><h2 id="tvTen">Thư viện</h2>
 <p class="lead">Định nghĩa, số hiệu và cách viết bài theo sách cô Thủy. Hai sách kia dùng để hiểu thêm và lấy thêm bài.</p>
+<div class="di gap" id="tvChon" role="group" aria-label="Chọn bài" style="margin-bottom:0"></div>
 <table class="stack gap"><thead><tr><th scope="col">Mục</th><th scope="col">Cô Thủy</th><th scope="col">Thầy Khánh</th><th scope="col">Brešar</th></tr></thead><tbody id="sach"></tbody></table></div></section>
-<section id="phong-viet"><div class="in"><h2>Phòng viết: Bài 5.9, trang 45</h2>
-<div class="the gap"><p>Cho nhóm G hữu hạn và K ≤ H ≤ G. Chứng minh [G : K] = [G : H]·[H : K].</p></div>
-<p class="lead gap">Viết trọn lời giải ra giấy rồi mới mở barem. Barem là đề xuất để tự chấm.</p>
-<button class="btn main gap" id="mo" aria-expanded="false">Viết xong, mở barem</button>
-<div id="barem" hidden><div class="the brm" id="ds"></div><p class="dem" id="diem"></p>
-<div class="the gap"><h3>Lời giải</h3><p class="gap">Vì G hữu hạn nên H và K hữu hạn. Từ K ≤ H ≤ G suy ra K ≤ G.</p><p>Áp dụng định lý Lagrange cho H ≤ G, cho K ≤ H và cho K ≤ G:</p><p>|G| = [G : H]·|H|, |H| = [H : K]·|K|, |G| = [G : K]·|K|.</p><p>Thay đẳng thức thứ hai vào đẳng thức thứ nhất: |G| = [G : H]·[H : K]·|K|. So với đẳng thức thứ ba: [G : K]·|K| = [G : H]·[H : K]·|K|.</p><p>Vì |K| ≥ 1 nên chia hai vế cho |K|, ta được điều phải chứng minh.</p></div></div></div></section>
 </main>
-<footer><div class="in"><p class="lead">Trang ôn tập cá nhân, không phải trang chính thức của khoa hay trường. Mới có bài 5 để thử cơ chế; nội dung chưa được duyệt.</p></div></footer>
+<footer><div class="in"><p class="lead">Trang ôn tập cá nhân, không phải trang chính thức của khoa hay trường. Phát biểu theo sách cô Thủy; câu hỏi, lời giải và barem do Claude soạn, chưa có người duyệt.</p></div></footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="bai/chung.js"></script>
+<script src="bai/b01.js"></script>
+<script src="bai/b02.js"></script>
+<script src="bai/b03.js"></script>
+<script src="bai/b04.js"></script>
+<script src="bai/b05.js"></script>
+<script src="bai/b06.js"></script>
+<script src="bai/b07.js"></script>
+<script src="bai/b08.js"></script>
+<script src="bai/b09.js"></script>
+<script src="bai/b10.js"></script>
+<script src="bai/b11.js"></script>
+<script src="bai/xuong.js"></script>
+<script src="bai/phong.js"></script>
+<script src="bai/baotang.js"></script>
 <script>
 {
-const $=i=>document.getElementById(i),KEY='ctds-quest.b5';
-let nho={};try{nho=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
-const luu=()=>{try{localStorage.setItem(KEY,JSON.stringify(nho))}catch{}};
-const MAU=['#e6c26c','#86bfa2','#93b1de','#df8f96','#b39bd6','#bcc47c','#e6b0bf','#7dbcc2','#cfa77c','#b3b5bf','#f0dba4','#a9d2ba'];
-
-/* Nhóm: phép thế lưu bằng mảng ảnh; (ab)(x)=a(b(x)) */
-const hop=(a,b)=>b.map(x=>a[x]);
-const ten=p=>{const s=[],d=new Set;p.forEach((_,i)=>{if(d.has(i)||p[i]===i)return;const c=[];let j=i;while(!d.has(j)){d.add(j);c.push(j+1);j=p[j]}s.push('('+c.join(' ')+')')});return s.join('')||'id'};
-const sinh=(gs,n)=>{const e=[...Array(n).keys()],r=[e],k=new Set([e+'']);for(let i=0;i<r.length;i++)for(const g of gs){const x=hop(r[i],g);if(!k.has(x+'')){k.add(x+'');r.push(x)}}return r};
-const tuPT=(ds,t)=>{const v=ds.map(x=>x+'');return{p:ds,ten:ds.map(t),nhan:ds.map(a=>ds.map(b=>v.indexOf(hop(a,b)+'')))}};
-const S3=[[0,1,2],[1,0,2],[0,2,1],[2,1,0],[1,2,0],[2,0,1]];
-const V4=[[0,1,2,3],[1,0,3,2],[2,3,0,1],[3,2,1,0]];
-const G={
- S3:{k:'S₃',mt:'phép thế bậc 3',...tuPT(S3,ten)},
- D4:{k:'D₈',mt:'đối xứng hình vuông',...tuPT(sinh([[1,2,3,0],[0,3,2,1]],4),ten)},
- A4:{k:'A₄',mt:'phép thế chẵn bậc 4',...tuPT(sinh([[1,2,0,3],[1,0,3,2]],4),ten)},
- Q8:(()=>{const u=['1','−1','i','−i','j','−j','k','−k'],c=[[[0,1],[1,1],[2,1],[3,1]],[[1,1],[0,-1],[3,1],[2,-1]],[[2,1],[3,-1],[0,-1],[1,1]],[[3,1],[2,1],[1,-1],[0,-1]]];
-  return{k:'Q₈',mt:'nhóm quaternion',ten:u,nhan:u.map((_,x)=>u.map((_,y)=>{const[z,d]=c[x>>1][y>>1],s=d*(x%2?-1:1)*(y%2?-1:1);return 2*z+(s<0?1:0)}))}})(),
- V4:{k:'V₄',mt:'nhóm Klein',...tuPT(V4,ten)},
- Z12:{k:'ℤ₁₂',mt:'nhóm cộng',cong:1,ten:[...Array(12).keys()].map(String),nhan:[...Array(12).keys()].map(a=>[...Array(12).keys()].map(b=>(a+b)%12))}
-};
-/* Hình của từng phần tử: đỉnh i sau phép thế nằm ở vị trí p(i) */
-const VT={S3:[[32,9],[9,49],[55,49]],D4:[[11,11],[53,11],[53,53],[11,53]],V4:[[7,16],[57,16],[57,48],[7,48]],A4:[[32,8],[8,52],[56,52],[32,37]]};
-const CANH={S3:'M32 9L9 49H55Z',D4:'M11 11H53V53H11Z',V4:'M7 16H57V48H7Z',A4:'M32 8L8 52H56ZM32 37L32 8M32 37L8 52M32 37L56 52'};
-const cuc=(x,y,rr,do_)=>[x+rr*Math.sin(do_*Math.PI/180),y-rr*Math.cos(do_*Math.PI/180)];
-function hinhPT(k,x){const g=G[k];let h='';
- if(VT[k]){h=`<path d="${CANH[k]}" class="nn"/>`+g.p[x].map((j,i)=>{const[a,b]=VT[k][j];return`<circle cx="${a}" cy="${b}" r="8" class="${i?'dt':'dd'}"/><text x="${a}" y="${b+4}" class="${i?'':'tr_'}">${i+1}</text>`}).join('')}
- else if(k==='Z12'){const[a,b]=cuc(32,32,19,x*30);h='<circle cx="32" cy="32" r="27" class="dt"/>'+[...Array(12).keys()].map(i=>{const p=cuc(32,32,27,i*30),q=cuc(32,32,i%3?23:20,i*30);return`<path d="M${p}L${q}" class="nn"/>`}).join('')+`<path d="M32 32L${a} ${b}" class="kim"/><circle cx="32" cy="32" r="3" class="dd"/>`}
- else{const am=x%2,t=x>>1;h=t?(()=>{const q=[[0,0],[-22,16],[24,10],[0,-26]],[u,v]=q[t],d=am?-1:1;return[1,2,3].map(i=>`<path d="M${32-q[i][0]} ${32-q[i][1]}L${32+q[i][0]} ${32+q[i][1]}" class="mo"/>`).join('')+`<path d="M32 32L${32+d*u} ${32+d*v}" class="kim" marker-end="url(#mt)"/>`})():am?'<circle cx="32" cy="32" r="14" class="dt"/>':'<circle cx="32" cy="32" r="14" class="dd"/>'}
- return`<svg viewBox="0 0 64 60" aria-hidden="true">${h}</svg>`}
-const bao=(g,gs)=>{const s=new Set([0]),q=[0];while(q.length){const a=q.pop();for(const x of gs){const c=g.nhan[a][x];if(!s.has(c)){s.add(c);q.push(c)}}}return[...s].sort((a,b)=>a-b)};
-const lop=(g,H,x,ph)=>H.map(h=>ph?g.nhan[h][x]:g.nhan[x][h]);
-const chia=(g,H,ph)=>{const r=[],d=new Set;g.ten.forEach((_,x)=>{if(d.has(x))return;const l=lop(g,H,x,ph);l.forEach(y=>d.add(y));r.push(l)});return r};
-const bang=(a,b)=>a.length===b.length&&a.every(x=>b.includes(x));
-const chuan=(g,H)=>g.ten.every((_,x)=>bang(lop(g,H,x),lop(g,H,x,1)));
-const goi=(g,x,ph,H='H')=>g.cong?(x?`${g.ten[x]} + ${H}`:H):x?(ph?H+g.ten[x]:g.ten[x]+H):H;
-
-/* Xưởng */
-const HD={S3:'Mỗi hình là tam giác sau khi thực hiện phép thế. Đỉnh 1 tô đậm để dễ theo dõi.',D4:'Mỗi hình là hình vuông sau một phép quay hoặc phép đối xứng.',A4:'Tứ diện đều nhìn từ trên xuống, đỉnh 4 ở giữa. Mỗi hình là một phép quay của tứ diện.',V4:'Bốn phép đối xứng của hình chữ nhật.',Z12:'Mặt đồng hồ 12 giờ. Cộng là quay kim.',Q8:'±i, ±j, ±k là hai chiều của ba trục. Chấm đặc là 1, chấm rỗng là −1.'};
-let kg='S3',gens=[4],ph=false;const xong=nho.xong??={},thay=nho.thay??={};
-const NV=[
- {id:'a',t:'Trong S₃, tìm H có lớp trái khác lớp phải.',ok:(k,H,c)=>k==='S3'&&!c,kl:'Đúng. S₃ không giao hoán, và H cấp 2 không chuẩn tắc.'},
- {id:'b',t:'Trong A₄, tìm H cấp 4. Bảng Cayley của nó có gì lạ?',ok:(k,H)=>k==='A4'&&H.length===4,kl:'Mỗi khối chỉ một màu: nhân lớp với lớp ra đúng một lớp. Đó là nhóm thương ở bài 6.'},
- {id:'c',t:'Trong D₈ (8 phép đối xứng của hình vuông), tìm hai nhóm con cấp 2: một cái cho khối sạch, một cái không.',ok:(k,H,c)=>{if(k==='D4'&&H.length===2)thay[c?'s':'k']=1;return thay.s&&thay.k},kl:'Cùng cấp 2 nhưng chỉ ⟨(1 3)(2 4)⟩ chuẩn tắc.'},
- {id:'d',t:'6 là ước của 12. Trong A₄, tìm nhóm con cấp 6.',ok:()=>false,nut:'Tôi tin là không có',kl:'Đúng, không có. Nếu |H| = 6 thì [A₄ : H] = 2 nên H chuẩn tắc, và x² ∈ H với mọi x. Mỗi chu trình độ dài 3 là c = (c²)², nên cả 8 chu trình nằm trong H, vô lý. Chiều đảo của Lagrange sai.'}];
-const veNV=()=>{$('nv').innerHTML=NV.map(n=>`<li class="the ${xong[n.id]?'x':''}"><p>${n.t}</p>${xong[n.id]?`<p><strong>Xong.</strong> ${n.kl}</p>`:n.nut?`<button class="btn gap" data-nv="${n.id}">${n.nut}</button>`:''}</li>`).join('')};
-$('nv').onclick=e=>{const i=e.target.dataset.nv;if(i){xong[i]=1;luu();veNV()}};
-function ve(){
- const g=G[kg],H=bao(g,gens),L=chia(g,H,ph),c=chuan(g,H),mau=[],n=g.ten.length;L.forEach((l,i)=>l.forEach(x=>mau[x]=MAU[i]));
- $('mtG').textContent=HD[kg];$('chonG').innerHTML=Object.entries(G).map(([k,x])=>`<button class="btn" data-g="${k}" aria-pressed="${k===kg}" title="${x.mt}">${x.k}</button>`).join('');
- $('lops').innerHTML=L.map((l,i)=>`<div class="lop" style="--m:${MAU[i]}"><b>${goi(g,l[0],ph)}</b>${l.map(x=>`<button class="pt hv" data-x="${x}" data-ten="${g.ten[x]}" aria-pressed="${gens.includes(x)}">${hinhPT(kg,x)}<span>${g.ten[x]}</span></button>`).join('')}</div>`).join('');
- $('dem').textContent=`|${g.k}| = ${n} = ${L.length} lớp × ${H.length} phần tử`;
- $('trai').setAttribute('aria-pressed',!ph);$('phai').setAttribute('aria-pressed',ph);
- const o=L.flat(),dau=new Set;let k=0;for(const l of L){dau.add(k);k+=l.length}
- $('cay').style.gridTemplateColumns=`repeat(${n},1fr)`;
- $('cay').innerHTML=o.flatMap((a,i)=>o.map((b,j)=>`<button data-a="${a}" data-b="${b}" aria-label="${g.ten[a]} nhân ${g.ten[b]}" style="background:${mau[g.nhan[a][b]]};${dau.has(j)&&j?'border-left:3px solid var(--ink0);':''}${dau.has(i)&&i?'border-top:3px solid var(--ink0)':''}">${n<=6?g.ten[g.nhan[a][b]]:''}</button>`)).join('');
- $('noi').innerHTML=H.length===1||H.length===n?'H đang là nhóm con tầm thường. Chọn phần tử sinh khác để thấy các khối.':c?'<b>Khối nào cũng một màu.</b> gH = Hg với mọi g, nên H chuẩn tắc (Định nghĩa 6.1). Nhờ vậy nhân hai lớp ra đúng một lớp.':'<b>Có khối lẫn nhiều màu.</b> Có g mà gH ≠ Hg, nên H không chuẩn tắc (Định nghĩa 6.1). Khi đó tích hai lớp phụ thuộc đại diện.';
- let doi=0;for(const v of NV)if(!xong[v.id]&&v.ok(kg,H,c)){xong[v.id]=1;doi=1}luu();if(doi)veNV();
-}
-$('chonG').onclick=e=>{const k=e.target.dataset.g;if(k){kg=k;gens=[];ve()}};
-$('lops').onclick=e=>{const x=e.target.closest('[data-x]')?.dataset.x;if(x!==undefined){const i=+x;gens=gens.includes(i)?gens.filter(y=>y!==i):[...gens,i].filter(Boolean);ve();$('lops').querySelector(`[data-x="${i}"]`)?.focus({preventScroll:true})}};
-$('trai').onclick=()=>{ph=false;ve()};$('phai').onclick=()=>{ph=true;ve()};$('xoa').onclick=()=>{gens=[];ve()};
-$('cay').onclick=e=>{const{a,b}=e.target.dataset;if(a===undefined)return;const g=G[kg],z=g.nhan[a][b],l=chia(g,bao(g,gens),ph).find(l=>l.includes(z));$('noi').textContent=`${g.ten[a]} ${g.cong?'+':'·'} ${g.ten[b]} = ${g.ten[z]}, thuộc lớp ${goi(g,l[0],ph)}.`};
-
-/* Đường đi */
-const TRAM=[
- {h:'Bắt đầu từ đâu?',o:[
-  {t:'Đặt n = [G : A] và gọi g₁A, …, gₙA là các lớp ghép trái phân biệt. G hữu hạn nên n hữu hạn.',d:1},
-  {t:'Lấy n = |G| / |A| lớp ghép trái.',k:'hong',n:'Vòng tròn.',v:'Số lớp bằng |G|/|A| chính là điều phải chứng minh.'},
-  {t:'Chọn a ∈ A có cấp bằng |A|.',k:'hong',n:'Ngõ cụt.',v:'A chưa chắc xyclic. V₄ có 4 phần tử nhưng không có phần tử cấp 4.'}]},
- {h:'Vì sao |G| = |g₁A| + … + |gₙA|?',o:[
-  {t:'Vì G là hợp của các lớp ghép.',k:'thieu',n:'Đúng, nhưng còn thiếu.',v:'Chỉ có hợp thì mới được dấu ≤. Phải nói thêm các lớp đôi một rời nhau.'},
-  {t:'Vì G là hợp của các lớp ghép và hai lớp phân biệt thì rời nhau (Định lý 5.5).',d:1}]},
- {h:'Vì sao |gᵢA| = |A|?',o:[
-  {t:'Vì a ↦ gᵢa là đẳng cấu nhóm từ A lên gᵢA.',k:'hong',n:'Sai.',v:'gᵢA thường không là nhóm: khi gᵢ ∉ A, lớp này không chứa e. Chỉ cần song ánh.'},
-  {t:'Vì a ↦ gᵢa là toàn ánh từ A lên gᵢA.',k:'thieu',n:'Đúng, nhưng còn thiếu.',v:'Toàn ánh mới cho |gᵢA| ≤ |A|. Cần đơn ánh nữa.'},
-  {t:'Vì a ↦ gᵢa là song ánh: gᵢa = gᵢb thì a = b nhờ luật giản ước (Bổ đề 5.8).',d:1}]},
- {h:'Kết luận. Giả thiết G hữu hạn dùng ở đâu?',o:[
-  {t:'Dùng để đếm: |G| = n·|A| là đẳng thức giữa các số nguyên dương.',d:1},
-  {t:'Dùng để các lớp rời nhau.',k:'hong',n:'Sai.',v:'Các lớp luôn rời nhau, kể cả khi G vô hạn, ví dụ nℤ trong ℤ.'}]}];
-let buoc=0,chonSai=new Set;
-const tron=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};TRAM.forEach(t=>t.o=tron(t.o));
-function veDuong(){
- const qua=TRAM.slice(0,buoc).map((t,i)=>`<div class="qua"><b>Trạm ${i+1}.</b> ${t.o.find(o=>o.d).t}</div>`).join(''),t=TRAM[buoc];
- $('duong').innerHTML=qua+(t?`<h3 class="gap">Trạm ${buoc+1}/${TRAM.length}: ${t.h}</h3>`+t.o.map((o,i)=>`<button class="opt ${chonSai.has(i)?o.k:''}" data-o="${i}">${o.t}</button>${chonSai.has(i)?`<p class="vi ${o.k}"><b>${o.n}</b> ${o.v}</p>`:''}`).join(''):`<p class="dem">Đi hết đường.</p><button class="btn gap" data-lai="1">Đi lại từ đầu</button>`);
-}
-$('duong').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.lai){buoc=0;TRAM.forEach(t=>t.o=tron(t.o))}else{const i=+b.dataset.o;if(TRAM[buoc].o[i].d){buoc++;chonSai=new Set}else{chonSai.add(i);veDuong();return}}chonSai=new Set;veDuong()};
-
-/* Bàn tính */
-let bt,chonBT=new Set,chuoi=0;
-const rd=a=>a[Math.random()*a.length|0];
-function deMoi(){
- const cu=bt&&bt.id;do{const k=rd(['S3','S3','D4','A4','Z12']),g=G[k],n=g.ten.length;let H;do H=bao(g,Math.random()<.75?[1+(Math.random()*(n-1)|0)]:[1+(Math.random()*(n-1)|0),1+(Math.random()*(n-1)|0)]);while(H.length===n||H.length>4);
- const x=rd(g.ten.map((_,i)=>i).filter(i=>!H.includes(i))),p=!g.cong&&Math.random()<.5;bt={g,H,x,p,id:k+H+x+p}}while(bt.id===cu);
- chonBT=new Set;$('kq').innerHTML='';$('cham').disabled=false;veBT()}
-function veBT(){const{g,H,x,p}=bt;
- $('de').textContent=`Trong ${g.k}, cho H = {${H.map(h=>g.ten[h]).join(', ')}}. Tìm ${goi(g,x,p)}.`;
- $('chonPT').innerHTML=g.ten.map((t,i)=>`<button class="pt" data-x="${i}" aria-pressed="${chonBT.has(i)}">${t}</button>`).join('')}
-$('chonPT').onclick=e=>{const x=e.target.dataset.x;if(x===undefined)return;chonBT.has(+x)?chonBT.delete(+x):chonBT.add(+x);veBT();$('chonPT').querySelector(`[data-x="${x}"]`).focus()};
-$('cham').onclick=()=>{const{g,H,x,p}=bt,D=lop(g,H,x,p),K=lop(g,H,x,!p),c=[...chonBT],s=g.cong?' + ':'·';
- const phep=()=>H.map(h=>p?`${g.ten[h]}${s}${g.ten[x]} = ${g.ten[g.nhan[h][x]]}`:`${g.ten[x]}${s}${g.ten[h]} = ${g.ten[g.nhan[x][h]]}`).join('; ');
- let m;if(!c.length)m='Chưa chọn phần tử nào.';
- else if(bang(c,D)){chuoi++;m=`<b>Đúng.</b> ${phep()}.`;$('cham').disabled=true}
- else{chuoi=0;m=bang(c,K)?`<b>Bạn vừa tính lớp ${p?'trái':'phải'}.</b> Đề hỏi ${goi(g,x,p)}, tức nhân ${g.ten[x]} ở bên ${p?'phải':'trái'}.`:c.length!==H.length?`<b>Chưa đúng.</b> Lớp nào cũng có đúng |H| = ${H.length} phần tử, bạn chọn ${c.length}.`:c.includes(0)?'<b>Chưa đúng.</b> Đại diện không thuộc H nên lớp này không chứa phần tử đơn vị.':!c.includes(x)?`<b>Chưa đúng.</b> Lớp phải chứa chính đại diện ${g.ten[x]}.`:'<b>Chưa đúng.</b> Tính lại từng tích, nhớ đi từ phải sang trái.'}
- $('kq').innerHTML=m;$('chuoi').textContent=chuoi?`Đúng liên tiếp: ${chuoi}`:''};
-$('moi').onclick=deMoi;
-
-/* Phòng lý thuyết. pb: phát biểu, {i} là chỗ trống; tr[i] = [đáp án, [phương án nhiễu, giải thích], …]; y: các ý phải có khi phát biểu trọn */
-const LT=[
-{id:'5.1',ten:'Định nghĩa 5.1: lớp ghép',tg:40,pb:['Cho G là một nhóm, A là một {0} của G và g ∈ G. Khi đó ta gọi:','gA = { {1} | a ∈ A } là lớp ghép {2} theo A đại diện bởi {3};','Ag = {ag | a ∈ A} là lớp ghép {4} theo A đại diện bởi g.'],
- tr:[['nhóm con',['tập con','Chỉ là tập con thì gA vẫn viết được, nhưng các lớp không còn chia G thành các phần rời nhau.'],['nhóm con chuẩn tắc','Thừa. Lớp ghép có với mọi nhóm con. Chuẩn tắc là khi gA = Ag.']],['ga',['ag','Đó là phần tử của Ag, lớp ghép phải.'],['a','Tập {a | a ∈ A} chính là A.']],['trái',['phải','g đứng bên trái A nên là lớp ghép trái.']],['g',['a','a chạy khắp A, còn g cố định. Đại diện là g.'],['e','e chỉ đại diện cho chính A.']],['phải',['trái','g đứng bên phải A nên là lớp ghép phải.']]],
- y:['G là nhóm, A là nhóm con, g ∈ G','gA = {ga | a ∈ A} là lớp ghép trái','Ag = {ag | a ∈ A} là lớp ghép phải','Nói rõ đại diện là g']},
-{id:'5.3',ten:'Định lý 5.3: khi nào cùng một lớp',tg:41,pb:['Cho G là nhóm và A là nhóm con của G. Với hai phần tử g, h ∈ G, các khẳng định sau là {0}:','1. h ∈ {1};','2. {2} ∈ A;','3. hA = {3}.'],
- tr:[['tương đương',['đúng','Không phải lúc nào cũng đúng. Định lý nói chúng cùng đúng hoặc cùng sai.']],['gA',['Ag','Với Ag thì điều kiện 2 phải là hg⁻¹ ∈ A.'],['A','h ∈ A chỉ ứng với trường hợp g ∈ A.']],['g⁻¹h',['hg⁻¹','Đó là điều kiện cho lớp phải: hg⁻¹ ∈ A ⇔ h ∈ Ag.'],['gh','Từ h = ga suy ra a = g⁻¹h, không phải gh.']],['gA',['Ag','Hai vế phải cùng là lớp trái.'],['A','hA = A chỉ khi h ∈ A.']]],
- y:['Giả thiết: A là nhóm con của G, g, h ∈ G','Nói rõ ba khẳng định tương đương','h ∈ gA','g⁻¹h ∈ A, đúng thứ tự','hA = gA']},
-{id:'5.4',ten:'Hệ quả 5.4',tg:41,pb:['Cho A là nhóm con của nhóm G. Khi đó, với {0} phần tử g ∈ G, ta có gA = A {1} {2}.'],
- tr:[['mọi',['một','Phát biểu đúng cho mọi g, không phải chỉ một g nào đó.']],['khi và chỉ khi',['nếu','Đúng nhưng còn thiếu: mới có một chiều.'],['chỉ khi','Đúng nhưng còn thiếu: mới có một chiều.']],['g ∈ A',['g = e','Đủ nhưng không cần: mọi g ∈ A đều cho gA = A.'],['g ∈ G','Nếu g ∉ A thì gA ≠ A.']]],
- y:['Với mọi g ∈ G','gA = A ⇔ g ∈ A, đủ hai chiều']},
-{id:'5.5',ten:'Định lý 5.5: các lớp chia G',tg:41,pb:['Cho G là nhóm, A là nhóm con của G. Khi đó:','1. G là {0} của tất cả các lớp ghép trái của G theo nhóm con A.','2. Hai lớp ghép trái gA và hA bất kỳ hoặc {1} hoặc {2}.'],
- tr:[['hợp',['giao','Giao của các lớp phân biệt là rỗng.'],['tích','Đây là phép hợp các tập hợp.']],['trùng nhau',['có cùng số phần tử','Điều này luôn đúng (Bổ đề 5.8), nên không phải một trong hai khả năng.']],['không giao nhau',['chỉ chung phần tử e','e chỉ nằm trong đúng một lớp, là A.'],['chứa nhau','Hai lớp chứa nhau thì đã trùng nhau.']]],
- y:['G là hợp của tất cả các lớp ghép trái','Hai lớp bất kỳ trùng nhau hoặc không giao nhau']},
-{id:'5.6',ten:'Ghi chú 5.6: tập thương, chỉ số',tg:42,pb:['Tập hợp tất cả {0} của nhóm G theo nhóm con A được gọi là {1} của nhóm G theo nhóm con A, ký hiệu G/A.','Nếu G/A {2} thì số phần tử của nó được gọi là {3} của nhóm con A trong G, ký hiệu [G : A].'],
- tr:[['các lớp ghép trái',['các nhóm con','Phần tử của G/A là các lớp gA, thường không phải nhóm con.'],['các phần tử','G/A là tập các lớp, không phải tập các phần tử của G.']],['tập thương',['nhóm thương','Chỉ gọi là nhóm thương khi A chuẩn tắc (Định lý 6.7).']],['hữu hạn',['khác rỗng','G/A luôn khác rỗng vì chứa A.']],['chỉ số',['cấp','Cấp của A là |A|, còn số lớp ghép là chỉ số.']]],
- y:['G/A = {gA | g ∈ G}, tập các lớp ghép trái','Gọi là tập thương, chưa phải nhóm thương','[G : A] là số phần tử của G/A khi G/A hữu hạn']},
-{id:'5.8',ten:'Bổ đề 5.8',tg:43,pb:['Cho G là nhóm và A là nhóm con của G. Khi đó, với {0} phần tử g ∈ G ta có |gA| = {1}.'],
- tr:[['mọi',['một','Lớp nào cũng cùng lực lượng với A, nên phải là mọi g.']],['|A|',['|G|','Chỉ đúng khi A = G hoặc trong một số trường hợp vô hạn.'],['[G : A]','Đó là số lớp ghép, không phải số phần tử của một lớp.']]],
- y:['Với mọi g ∈ G','|gA| = |A|']},
-{id:'5.9',ten:'Định lý 5.9: Lagrange',tg:43,pb:['Cho G là một nhóm {0} và A là {1} của G. Khi đó |G| = {2} · |A|.'],
- tr:[['hữu hạn',['Abel','Không cần giao hoán. S₃ vẫn dùng được.'],['xyclic','Không cần. V₄ không xyclic mà vẫn dùng được.']],['nhóm con',['tập con','S₃ có tập con 4 phần tử, nhưng 4 không là ước của 6.'],['nhóm con chuẩn tắc','Thừa. Định lý đúng với mọi nhóm con.']],['[G : A]',['o(g)','o(g) là cấp của một phần tử. Ở đây cần số lớp ghép.'],['|gA|','|gA| = |A|, không phải số lớp.']]],
- y:['G hữu hạn','A là nhóm con của G','|G| = [G : A]·|A|']},
-{id:'5.10',ten:'Hệ quả 5.10',tg:43,pb:['Cho G là nhóm hữu hạn cấp n. Khi đó:','1. Nếu A là nhóm con của G thì |A| là {0} của n;','2. Nếu g ∈ G thì {1} là ước của n.'],
- tr:[['ước',['bội','A nằm trong G nên |A| ≤ n.'],['ước nguyên tố','Thừa. V₄ là nhóm con của A₄, và 4 không nguyên tố.']],['o(g)',['g','g là phần tử của nhóm, chưa chắc là số.'],['[G : g]','Chỉ số dùng cho nhóm con, không dùng cho phần tử.']]],
- y:['G hữu hạn cấp n','|A| là ước của n với mọi nhóm con A','o(g) là ước của n với mọi g ∈ G']},
-{id:'5.11',ten:'Hệ quả 5.11',tg:43,pb:['Nếu nhóm G có cấp {0} thì:','1. G chỉ có đúng {1} nhóm con là các nhóm con tầm thường;','2. G là một nhóm {2}.'],
- tr:[['nguyên tố',['lẻ','ℤ₃ × ℤ₃ có cấp 9 lẻ nhưng không xyclic.'],['hữu hạn','V₄ hữu hạn nhưng không xyclic.']],['hai',['một','Có {e} và G, khác nhau vì |G| > 1.']],['xyclic',['Abel','Đúng nhưng yếu hơn điều sách khẳng định. Xyclic suy ra Abel.']]],
- y:['|G| là số nguyên tố','Chỉ có hai nhóm con {e} và G','G xyclic']}];
-const NGAY=864e5,HEN=[0,1,2,4,7],lt=nho.lt??={};let lm=0,lc='dien',lf=[],la=0,lg=0,lo=[],lx=0;
-const lai=()=>{lf=[];la=0;lg=0;lx=0;lo=LT[lm].tr.map(t=>tron([t[0],...t.slice(1).map(x=>x[0])]))};
-const thuoc=i=>lt[i]?.h>Date.now();
-function veLT(foc){const m=LT[lm],het=lf.filter(x=>x!==undefined).length===m.tr.length,saiO=m.tr.map((t,i)=>lg&&lf[i]!==undefined&&lf[i]!==t[0]),xongL=het&&lg&&!saiO.some(Boolean);
- $('ltTien').textContent=`Điền đúng ${LT.filter(x=>lt[x.id]?.d).length}/${LT.length}. Đang thuộc ${LT.filter(x=>thuoc(x.id)).length}/${LT.length}. Đến hạn ôn ${LT.filter(x=>lt[x.id]?.b&&!thuoc(x.id)).length}.`;
- $('ltMuc').innerHTML=LT.map((x,i)=>`<button data-i="${i}" class="${thuoc(x.id)?'t2':lt[x.id]?.d?'t1':''}" ${i===lm?'aria-current="true"':''} aria-label="${x.ten}">${x.id}</button>`).join('');
- $('ltDien').setAttribute('aria-pressed',lc==='dien');$('ltTron').setAttribute('aria-pressed',lc==='tron');
- const day=(o)=>m.pb.map(p=>`<p>${p.replace(/\{(\d)\}/g,(_,i)=>o(+i))}</p>`).join('');let h=`<h3>${m.ten}</h3>`;
- if(lc==='dien'){
-  h+=`<div class="pb gap">${day(i=>`<button class="tr ${lg&&lf[i]!==undefined?(saiO[i]?'hong':'dung'):''}" data-o="${i}" aria-pressed="${!xongL&&i===la}" aria-label="Chỗ trống ${i+1}${lf[i]?': '+lf[i]:''}">${lf[i]??'…'}</button>`)}</div>`;
-  if(lg)h+=m.tr.map((t,i)=>saiO[i]?`<p class="vi"><b>${lf[i]}:</b> ${t.slice(1).find(x=>x[0]===lf[i])[1]}</p>`:'').join('');
-  h+=xongL?`<p class="gap"><b>Đúng cả.</b> Sách in ở trang ${m.tg}.</p><div class="row gap"><button class="btn main" data-v="tron">Thử phát biểu trọn</button><button class="btn" data-v="sau">Mục sau</button></div>`:lg&&saiO.some(Boolean)?`<button class="btn main gap" data-v="sua">Sửa chỗ sai</button>`:`<div class="cc" role="group" aria-label="Chọn cho chỗ trống ${la+1}">${lo[la].map((x,j)=>`<button data-c="${j}">${x}</button>`).join('')}</div><button class="btn main gap" data-v="cham" ${het?'':'disabled'}>Chấm</button>`;
- }else if(!lx)h+=`<p class="gap">Viết trọn phát biểu ra giấy, đủ giả thiết và kết luận. Viết xong mới mở.</p><button class="btn main gap" data-v="mo">Mở phát biểu trong sách</button>`;
- else h+=`<div class="pb gap" style="line-height:1.8">${day(i=>`<b>${m.tr[i][0]}</b>`)}</div><p class="gap">Bài của bạn có đủ các ý này không?</p><div class="brm">${m.y.map((y,i)=>`<label for="y${i}"><input type="checkbox" id="y${i}"><span>${y}</span></label>`).join('')}</div><button class="btn main gap" data-v="ghi">Ghi kết quả</button><p class="gap" id="ltKq" aria-live="polite"></p>`;
- $('ltThe').innerHTML=h;if(foc)$('ltThe').querySelector(foc)?.focus({preventScroll:true})}
-$('ltMuc').onclick=e=>{const i=e.target.dataset.i;if(i){lm=+i;lai();veLT()}};
-$('ltDien').onclick=()=>{lc='dien';lai();veLT()};$('ltTron').onclick=()=>{lc='tron';lai();veLT()};
-$('ltThe').onclick=e=>{const b=e.target.closest('button');if(!b)return;const m=LT[lm],{o,c,v}=b.dataset;
- if(o!==undefined){if(lg)return;la=+o;veLT(`[data-o="${o}"]`)}
- else if(c!==undefined){lf[la]=lo[la][c];for(let k=1;k<=m.tr.length;k++){const j=(la+k)%m.tr.length;if(lf[j]===undefined){la=j;break}}veLT(m.tr.every((_,i)=>lf[i]!==undefined)?'[data-v=cham]':'.cc button')}
- else if(v==='cham'){lg=1;if(m.tr.every((t,i)=>lf[i]===t[0])){(lt[m.id]??={}).d=1;luu()}veLT('.btn')}
- else if(v==='sua'){m.tr.forEach((t,i)=>{if(lf[i]!==t[0])lf[i]=undefined});la=m.tr.findIndex((_,i)=>lf[i]===undefined);lg=0;veLT('.cc button')}
- else if(v==='tron'){lc='tron';lai();veLT('.btn')}
- else if(v==='sau'){lm=(lm+1)%LT.length;lc='dien';lai();veLT('.tr')}
- else if(v==='mo'){lx=1;veLT('input')}
- else if(v==='ghi'){const th=m.y.filter((_,i)=>!$('y'+i).checked),s=lt[m.id]??={};s.b=th.length?0:Math.min((s.b||0)+1,4);s.h=Date.now()+HEN[s.b]*NGAY;if(th.length)s.d=0;luu();veLT();
-  $('ltThe').querySelector('.brm')?.remove();$('ltThe').querySelector('[data-v=ghi]').remove();$('ltKq').innerHTML=(th.length?`<b>Còn thiếu:</b> ${th.join('; ')}. Quay lại điền khuyết mục này một lượt.`:`<b>Đủ ý.</b> Hẹn ôn lại sau ${HEN[s.b]} ngày.`)+`<br><button class="btn main gap" data-v="${th.length?'lai':'sau'}">${th.length?'Điền khuyết lại':'Mục sau'}</button>`}
- else if(v==='lai'){lc='dien';lai();veLT('.tr')}};
-lai();veLT();
-
-/* Bảo tàng. tc = [Abel, xyclic, hữu hạn, mọi phần tử cấp hữu hạn]: 1 có, 0 không, chuỗi = tùy */
-/* Tranh của từng hiện vật, khung 160 × 110 */
-const L=(a,b,c,d,k='nn',m='')=>`<path d="M${a} ${b}L${c} ${d}" class="${k}"${m?' marker-end="url(#mt)"':''}/>`,Cc=(x,y,q,k='dd')=>`<circle cx="${x}" cy="${y}" r="${q}" class="${k}"/>`,Pp=(d,k='nn',m='')=>`<path d="${d}" class="${k}"${m?' marker-end="url(#mt)"':''}/>`,Tt=(x,y,t,k='')=>`<text x="${x}" y="${y}" class="${k}">${t}</text>`,day=n=>[...Array(n).keys()];
-const gcd=(a,b)=>b?gcd(b,a%b):a;
-const anh=(a,b,c,d,t='')=>{const f=(x,y)=>`${58+36*x} ${84-36*y}`;return L(10,84,150,84,'mo')+L(58,104,58,6,'mo')+Pp(`M${f(0,0)}L${f(1,0)}L${f(1,1)}L${f(0,1)}Z`,'net')+Pp(`M${f(0,0)}L${f(a,c)}L${f(a+b,c+d)}L${f(b,d)}Z`,'to1')+Pp(`M${f(0,0)}L${f(a,c)}`,'kim',1)+Pp(`M${f(0,0)}L${f(b,d)}`,'kim2',1)+(t?Tt(122,103,t):'')};
-const luoi=(x0,y0,n,m,q,k)=>day(n).map(i=>day(m).map(j=>Cc(x0+i*q,y0-j*q,2.6,k||'dd')).join('')).join('');
-const da=(n,x,y,q,l=0)=>'M'+day(n).map(i=>cuc(x,y,q,l+i*360/n).join(' ')).join('L')+'Z';
-const TRANH={
-'ℤ':()=>L(4,72,156,72)+day(7).map(i=>Cc(14+i*22,72,4)+Tt(14+i*22,94,'−3 −2 −1 0 1 2 3'.split(' ')[i])).join('')+[3,4,5].map(i=>Pp(`M${14+i*22} 64Q${25+i*22} 36 ${34+i*22} 63`,'kim',1)).join(''),
-'ℚ':()=>L(6,96,154,96)+day(9).flatMap(q=>day(3*(q+1)+1).filter(p=>gcd(p,q+1)===1).map(p=>L(12+45*p/(q+1),96,12+45*p/(q+1),96-82/(q+1),q?'nn':'kim'))).join(''),
-'ℝ, ℂ':()=>L(10,92,152,92,'mo',1)+L(22,104,22,8,'mo',1)+L(22,92,98,72,'kim',1)+L(22,92,54,34,'kim2',1)+L(98,72,130,14,'net')+L(54,34,130,14,'net')+L(22,92,128,16,'nn',1),
-'ℚ*, ℝ*, ℂ*':()=>L(8,58,152,58)+Cc(80,58,7,'dt')+Tt(80,82,'0')+Pp('M104 48Q80 14 56 47','kim',1)+Cc(104,58,4)+Cc(56,58,4)+Tt(104,80,'a')+Tt(56,80,'−a'),
-'ℝ⁺':()=>L(8,92,152,92,'mo',1)+L(66,104,66,6,'mo',1)+Pp('M12 87Q74 82 96 52T128 8','kim')+Cc(66,78,3.5)+Tt(54,76,'1')+Tt(136,24,'2ˣ'),
-'{±1}':()=>Cc(44,56,17,'to2')+Cc(116,56,17,'to1')+Tt(44,61,'1','lon')+Tt(116,61,'−1','lon')+Pp('M58 40Q80 20 101 39','nn',1)+Pp('M102 73Q80 93 59 74','nn',1),
-'ℤₙ':()=>Cc(80,55,44,'dt')+day(12).map(i=>{const[a,b]=cuc(80,55,34,i*30);return Tt(a,b+4,i)}).join('')+Pp(`M80 55L${cuc(80,55,22,150).join(' ')}`,'kim',1)+Cc(80,55,3),
-'Uₙ':()=>L(14,55,146,55,'mo')+L(80,4,80,106,'mo')+Cc(80,55,44,'vo')+Pp(da(5,80,55,44,90),'to1')+day(5).map(i=>Cc(...cuc(80,55,44,90+i*72),4.5)).join('')+Tt(134,50,'1'),
-'U':()=>Cc(80,55,28,'vo')+day(11).flatMap(q=>day(q+1).filter(p=>gcd(p,q+1)===1).map(p=>{const g=90+360*p/(q+1);return`<path d="M${cuc(80,55,28,g).join(' ')}L${cuc(80,55,28+22/Math.sqrt(q+1),g).join(' ')}" class="${q?'nn':'kim'}"/>`})).join(''),
-'H':()=>L(14,55,146,55,'mo')+L(80,4,80,106,'mo')+Cc(80,55,42,'vo')+L(80,55,122,55)+L(80,55,...cuc(80,55,42,35),'kim')+Pp('M98 55A18 18 0 0 0 91 41','kim2',1)+Cc(...cuc(80,55,42,35),4.5)+Tt(118,24,'z'),
-'ℤ[i]':()=>luoi(14,98,7,5,22)+L(36,76,58,76,'kim',1)+L(36,76,36,54,'kim2',1)+Tt(52,92,'1')+Tt(26,60,'i')+L(36,76,99,33,'nn',1),
-'ℚ[√2]∖{0}':()=>L(8,72,152,72,'mo')+L(52,106,52,4,'mo')+Cc(52,72,6,'dt')+L(57,72,86,72,'kim',1)+L(52,67,52,26,'kim2',1)+Tt(82,90,'1')+Tt(34,30,'√2')+Cc(121,29,4.5)+L(121,29,121,72,'net')+L(121,29,52,29,'net')+Tt(122,18,'a + b√2'),
-'𝓜ₙ(ℝ)':()=>[22,94].map((x,k)=>Pp(`M${x+5} 24H${x}V86H${x+5}M${x+39} 24H${x+44}V86H${x+39}`)+day(9).map(i=>`<rect x="${x+5+(i%3)*12}" y="${30+(i/3|0)*18}" width="10" height="14" rx="2" class="${(i+k)%2?'to1':'to2'}"/>`).join('')).join('')+Tt(80,61,'+','lon'),
-'GLₙ(ℝ)':()=>anh(1.35,.5,.3,1.2),
-'SLₙ(ℝ)':()=>anh(1.25,.5,.4,.96,'S = 1'),
-'(a −b; b a)':()=>anh(1.15,-.65,.65,1.15),
-'(cos −sin; sin cos)':()=>anh(.866,-.5,.5,.866)+Pp('M104 84A46 46 0 0 0 97 60','nn',1),
-'(1 a; 0 1)':()=>anh(1,.95,0,1),
-'(a b; 0 c)':()=>anh(1.7,.5,0,.7),
-'(a a; a a)':()=>L(10,84,150,84,'mo')+L(58,104,58,6,'mo')+Pp('M58 84H94V48H58Z','net')+L(58,84,126,16,'kim')+Cc(58,84,3)+Cc(126,16,3)+Tt(132,58,'bẹp'),
-'S₃':()=>Pp('M80 12L32 92H128Z','to1')+L(80,4,80,104,'net')+L(24,96,112,47,'net')+L(136,96,48,47,'net')+[[80,12],[32,92],[128,92]].map(([a,b],i)=>Cc(a,b,9,i?'dt':'dd')+Tt(a,b+4,i+1,i?'':'tr_')).join(''),
-'Sₙ':()=>[2,0,1,4,3].map((j,i)=>Pp(`M${24+i*28} 20C${24+i*28} 60 ${24+j*28} 50 ${24+j*28} 90`,i%2?'kim2':'kim')+Cc(24+i*28,20,5)+Cc(24+i*28,90,5)).join(''),
-'A₄':()=>L(80,2,80,108,'net')+L(28,74,136,70,'net')+Pp('M80 14L28 74L88 98Z','to1')+Pp('M80 14L136 70L88 98Z','to2')+Pp('M62 9A19 6 0 1 0 98 9','nn',1)+[[80,14],[28,74],[88,98],[136,70]].map(([a,b])=>Cc(a,b,5)).join(''),
-'V₄':()=>`<rect x="30" y="28" width="100" height="54" rx="2" class="to2"/>`+L(80,8,80,102,'net')+L(12,55,148,55,'net')+[[30,28],[130,28],[130,82],[30,82]].map(([a,b],i)=>Cc(a,b,8,i?'dt':'dd')+Tt(a,b+4,i+1,i?'':'tr_')).join(''),
-'D₈':()=>`<rect x="47" y="22" width="66" height="66" rx="2" class="to1"/>`+L(80,4,80,106,'net')+L(28,55,132,55,'net')+L(36,11,124,99,'net')+L(124,11,36,99,'net')+Pp('M80 41A14 14 0 1 1 66 55','kim',1),
-'Q₈':()=>['i','j','k'].map((t,i)=>{const[a,b]=cuc(80,60,40,i*120);return Cc(a,b,13,i===1?'to2':'to1')+Tt(a,b+5,t,'lon')}).join('')+day(3).map(i=>`<path d="M${cuc(80,60,40,i*120+26).join(' ')}A40 40 0 0 1 ${cuc(80,60,40,i*120+92).join(' ')}" class="nn" marker-end="url(#mt)"/>`).join('')+Tt(80,66,'ij = k'),
-'S(X)':()=>`<ellipse cx="80" cy="55" rx="68" ry="46" class="vo"/>`+[[46,40],[74,28],[108,42],[60,76],[98,78]].map(([a,b])=>Cc(a,b,5)).join('')+Pp('M50 34Q58 24 67 27','kim',1)+Pp('M80 26Q98 24 105 35','kim',1)+Pp('M102 46Q74 58 52 44','kim',1)+Pp('M66 72Q80 64 92 73','kim2',1)+Pp('M92 83Q78 92 66 81','kim2',1),
-'a + b + 1':()=>L(4,62,156,62)+day(7).map(i=>Cc(14+i*22,62,i===2?8:4,i===2?'to1':'dd')+Tt(14+i*22,86,'−3 −2 −1 0 1 2 3'.split(' ')[i])).join('')+Tt(58,40,'đơn vị'),
-'a · t · b':()=>Cc(80,58,36,'vo')+day(8).map(i=>Cc(...cuc(80,58,36,i*45),i===3?8:4.5,i===3?'to1':'dd')).join('')+Pp('M86 14A45 45 0 0 1 119 82','kim',1)+Tt(80,14,'e')+Tt(130,98,'t⁻¹'),
-'b · a':()=>Tt(38,32,'a','lon')+Tt(122,32,'b','lon')+L(46,40,112,76,'kim',1)+L(114,40,48,76,'kim2',1)+Tt(38,94,'b','lon')+Tt(122,94,'a','lon'),
-'(ac, ad + b)':()=>L(8,82,152,82,'mo',1)+L(48,106,48,4,'mo',1)+L(24,106,122,8,'net')+L(12,78,150,22,'kim')+Cc(48,63.400,4)+Tt(36,60,'b')+Tt(98,14,'y = x')+Tt(126,52,'ax + b'),
-'A × B':()=>`<rect x="38" y="42" width="110" height="20" rx="10" class="to2"/><rect x="60" y="8" width="20" height="76" rx="10" class="to1"/>`+luoi(48,74,5,3,22)+Tt(93,103,'A','lon')+Tt(20,56,'B','lon'),
-'ℤ × ℤ':()=>luoi(14,98,7,5,22)+L(58,54,80,54,'kim',1)+L(58,54,58,32,'kim2',1)+`<rect x="62" y="60" width="42" height="16" fill="var(--panel)"/><rect x="14" y="34" width="40" height="16" fill="var(--panel)"/>`+Tt(83,72,'(1, 0)')+Tt(34,46,'(0, 1)'),
-'G/A':()=>day(4).map(i=>`<rect x="${8+i*20}" y="12" width="18" height="86" rx="4" fill="${MAU[i]}" stroke="none"/>`+day(4).map(j=>Cc(17+i*20,25+j*20,3,'d0')).join('')).join('')+L(94,55,114,55,'nn',1)+day(4).map(i=>`<circle cx="136" cy="${20+i*24}" r="9" fill="${MAU[i]}" class="vien"/>`).join(''),
-'ℚ/ℤ':()=>L(12,92,72,92)+Cc(12,92,5)+Cc(72,92,5,'dt')+Tt(12,78,'0')+Tt(72,78,'1')+Pp('M42 82Q48 40 74 36','nn',1)+Cc(112,46,32,'vo')+day(6).flatMap(q=>day(q+1).filter(p=>gcd(p,q+1)===1).map(p=>Cc(...cuc(112,46,32,360*p/(q+1)),q?2.6:5,q?'dd':'to1'))).join(''),
-'GLₙ/SLₙ':()=>[2,1,.5,-1].map((t,i)=>Pp(`M${20+16} ${14+i*25}H118L${102} ${30+i*25}H20Z`,i===1?'to1':'to2')+Tt(136,27+i*25,String(t).replace('-','−').replace('.',','))).join(''),
-'Aut(G)':()=>Pp(da(5,42,55,32),'to2')+Pp('M'+[0,2,4,1,3].map(i=>cuc(120,55,32,i*72).join(' ')).join('L')+'Z','to1')+day(5).map(i=>Cc(...cuc(42,55,32,i*72),4)+Cc(...cuc(120,55,32,i*72),4)).join('')+L(76,55,86,55,'nn',1),
-'Hom(G, H)':()=>`<ellipse cx="38" cy="55" rx="28" ry="46" class="vo"/><ellipse cx="124" cy="55" rx="28" ry="46" class="vo"/>`+[[24,1],[44,1],[66,2],[86,2]].map(([y,j])=>Cc(38,y,4.500)+L(44,y,116,j*32+7,j>1?'kim2':'kim',1)).join('')+Cc(124,39,4.500)+Cc(124,71,4.500)+Cc(124,20,4.500)+Tt(80,104,'φ')};
-const ve2=k=>`<svg viewBox="0 0 160 110" aria-hidden="true">${TRANH[k]?.()??''}</svg>`;
-const TC=['Abel','xyclic','hữu hạn','mọi phần tử có cấp hữu hạn'];
-const GIAN={so:'Nhóm số',mt:'Nhóm ma trận',pt:'Phép thế và đối xứng',la:'Phép toán lạ',du:'Dựng từ nhóm khác'};
-const M=t=>String(t).replace(/\(([^\s;()]+) ([^\s;()]+); ([^\s;()]+) ([^\s;()]+)\)/g,(_,a,b,c,d)=>`<span class="mtr"><span>${a}</span><span>${b}</span><span>${c}</span><span>${d}</span></span>`);
-const BT=[
-{g:'so',k:'ℤ',t:'Số nguyên',p:'(ℤ, +)',e:'0',n:'−a',tc:[1,1,0,0],o:'Ví dụ 2.3, 4.7, Ghi chú 4.17',v:'Mọi nhóm con đều có dạng mℤ. Mọi nhóm xyclic vô hạn đều đẳng cấu với ℤ.',b:'Nhóm xyclic thì hữu hạn.'},
-{g:'so',k:'ℚ',t:'Số hữu tỉ, cộng',p:'(ℚ, +)',e:'0',n:'−a',tc:[1,0,0,0],o:'Ví dụ 2.3, Bài 4.9, 4.15, 7.19',v:'Nhóm con sinh bởi hữu hạn phần tử thì xyclic, nhưng cả ℚ thì không.',b:'Mọi nhóm con hữu hạn sinh đều xyclic thì cả nhóm xyclic.'},
-{g:'so',k:'ℝ, ℂ',t:'Số thực, số phức, cộng',p:'(ℝ, +) và (ℂ, +)',e:'0',n:'−a',tc:[1,0,0,0],o:'Ví dụ 2.3, 7.2',v:'(ℝ, +) đẳng cấu với (ℝ⁺, ·) nhưng không đẳng cấu với (ℝ*, ·).'},
-{g:'so',k:'ℚ*, ℝ*, ℂ*',t:'Số khác 0, nhân',p:'phép nhân số',e:'1',n:'1/a',tc:[1,0,0,0],o:'Ví dụ 2.3, 5.7, Bài 4.3, 4.9',v:'Trong ℝ*, −1 có cấp 2 còn 2 có cấp vô hạn.'},
-{g:'so',k:'ℝ⁺',t:'Số thực dương, nhân',p:'(ℝ⁺, ·)',e:'1',n:'1/a',tc:[1,0,0,0],o:'Ví dụ 5.7, Bài 7.16, 7.17',v:'Đẳng cấu với (ℝ, +) qua x ↦ 2ˣ. Có chỉ số 2 trong ℝ*.'},
-{g:'so',k:'{±1}',t:'Nhóm hai phần tử',p:'{−1, 1} với phép nhân',e:'1',n:'chính nó',tc:[1,1,1,1],o:'Bài 2.1, 7.18',v:'Đẳng cấu với GLₙ(ℝ)/{A | det A > 0}.'},
-{g:'so',k:'ℤₙ',t:'Lớp đồng dư, cộng',p:'k̄ + s̄ là lớp của k + s (hình: n = 12)',e:'0̄',n:'lớp của −k',tc:[1,1,1,1],o:'Bài 2.4, Ví dụ 6.8, Bài 7.13',v:'Mọi nhóm xyclic cấp n đều đẳng cấu với ℤₙ. Chính là nhóm thương ℤ/nℤ.',x:'Z12'},
-{g:'so',k:'Uₙ',t:'Căn bậc n của 1',p:'{z ∈ ℂ | zⁿ = 1}, phép nhân (hình: n = 5)',e:'1',n:'z̄',tc:[1,1,1,1],o:'Bài 2.1, Ví dụ 4.12',v:'Sinh bởi cos(2π/n) + i sin(2π/n). Đẳng cấu với ℤₙ.'},
-{g:'so',k:'U',t:'Mọi căn của 1',p:'{z ∈ ℂ | có n ∈ ℕ* để zⁿ = 1}, phép nhân',e:'1',n:'z̄',tc:[1,0,0,1],o:'Bài 2.1, 4.3, 7.17',v:'Đẳng cấu với ℚ/ℤ.',b:'Nhóm vô hạn thì có phần tử cấp vô hạn.'},
-{g:'so',k:'H',t:'Đường tròn đơn vị',p:'{z ∈ ℂ | |z| = 1}, phép nhân',e:'1',n:'z̄',tc:[1,0,0,0],o:'Bài 2.1, 5.5, 7.17',v:'Lớp ghép trong ℂ* là các đường tròn tâm O. Đẳng cấu với ℝ/ℤ và với nhóm ma trận quay.'},
-{g:'so',k:'ℤ[i]',t:'Số nguyên Gauss, cộng',p:'{a + bi | a, b ∈ ℤ}, phép cộng',e:'0',n:'−a − bi',tc:[1,0,0,0],o:'Bài 2.2, 7.16',v:'Đẳng cấu với ℤ × ℤ.'},
-{g:'so',k:'ℚ[√2]∖{0}',t:'Nhân trong ℚ[√2]',p:'{a + b√2 ≠ 0 | a, b ∈ ℚ}, phép nhân',e:'1',n:'(a − b√2)/(a² − 2b²)',tc:[1,0,0,0],o:'Bài 2.1, 7.2',v:'Nghịch đảo có nghĩa vì a² − 2b² ≠ 0, do √2 vô tỉ.'},
-{g:'mt',k:'𝓜ₙ(ℝ)',t:'Ma trận vuông, cộng',p:'phép cộng ma trận',e:'ma trận 0',n:'−A',tc:[1,0,0,0],o:'Ví dụ 2.3',v:'Là nhóm với phép cộng. Với phép nhân chỉ là vị nhóm.'},
-{g:'mt',k:'GLₙ(ℝ)',t:'Nhóm tuyến tính tổng quát, n ≥ 2',p:'ma trận khả nghịch, phép nhân',e:'Iₙ',n:'A⁻¹',tc:[0,0,0,0],o:'Ví dụ 2.3, 2.8, 5.2, Bài 4.2',v:'Không Abel với n ≥ 2.',b:'Tích hai phần tử cấp hữu hạn thì có cấp hữu hạn (Bài 4.2: cấp 4 nhân cấp 3 ra cấp vô hạn).'},
-{g:'mt',k:'SLₙ(ℝ)',t:'Nhóm tuyến tính đặc biệt, n ≥ 2',p:'{A | det A = 1}, phép nhân',e:'Iₙ',n:'A⁻¹',tc:[0,0,0,0],o:'Bài 2.5, Ví dụ 3.9, 6.2, 7.17',v:'Là hạt nhân của det, nên chuẩn tắc trong GLₙ(ℝ).'},
-{g:'mt',k:'(a −b; b a)',t:'ℂ* viết bằng ma trận',p:'a, b ∈ ℝ, a² + b² ≠ 0, phép nhân',e:'I₂',n:'(a b; −b a) chia cho a² + b²',tc:[1,0,0,0],o:'Ví dụ 3.9, 7.2',v:'Đẳng cấu với ℂ* qua a + bi.',b:'Nhóm ma trận cấp 2 thì không giao hoán.'},
-{g:'mt',k:'(cos −sin; sin cos)',t:'Ma trận quay',p:'α ∈ ℝ, phép nhân',e:'I₂ (α = 0)',n:'quay góc −α',tc:[1,0,0,0],o:'Bài 2.6(5), 4.9',v:'Nhân hai ma trận là cộng hai góc. Đẳng cấu với H.'},
-{g:'mt',k:'(1 a; 0 1)',t:'ℝ giấu trong ma trận',p:'a ∈ ℝ, phép nhân',e:'I₂ (a = 0)',n:'(1 −a; 0 1)',tc:[1,0,0,0],o:'Bài 2.6(4), Ví dụ 4.7',v:'Nhân hai ma trận là cộng hai số a. Đẳng cấu với (ℝ, +).'},
-{g:'mt',k:'(a b; 0 c)',t:'Tam giác trên khả nghịch',p:'a, b, c ∈ ℝ, ac ≠ 0, phép nhân',e:'I₂',n:'(1/a −b/ac; 0 1/c)',tc:[0,0,0,0],o:'Bài 2.6(3), 6.2(3)',v:'Là nhóm con của GL₂(ℝ) nhưng không chuẩn tắc.'},
-{g:'mt',k:'(a a; a a)',t:'Nhóm toàn ma trận suy biến',p:'a ∈ ℝ, a ≠ 0, phép nhân',e:'a = 1/2',n:'ứng với 1/(4a)',tc:[1,0,0,0],o:'Bài 2.6(6), 3.3, 7.16',v:'Đẳng cấu với ℝ* qua a ↦ 2a. Không là nhóm con của GL₂(ℝ).',b:'Nhóm nhân ma trận phải có đơn vị là ma trận đơn vị.'},
-{g:'pt',k:'S₃',t:'Phép thế bậc 3',p:'hợp thành ánh xạ',e:'id',n:'ánh xạ ngược',tc:[0,0,1,1],o:'Ví dụ 1.4, 5.2, 6.2',v:'Nhóm không Abel có cấp nhỏ nhất.',b:'Mọi nhóm con đều chuẩn tắc.',x:'S3'},
-{g:'pt',k:'Sₙ',t:'Nhóm hoán vị bậc n, n ≥ 3',p:'hợp thành ánh xạ',e:'id',n:'ánh xạ ngược',tc:[0,0,1,1],o:'Ví dụ 2.3, Bài 3.7, 4.4, 6.1',v:'Có n! phần tử. Vòng xích độ dài k có cấp k.'},
-{g:'pt',k:'A₄',t:'Phép thế chẵn bậc 4',p:'hợp thành ánh xạ',e:'id',n:'ánh xạ ngược',tc:[0,0,1,1],o:'Bài 2.9, 3.6',v:'Có 12 phần tử.',b:'d là ước của |G| thì G có nhóm con cấp d: ở đây không có nhóm con cấp 6.',x:'A4'},
-{g:'pt',k:'V₄',t:'Nhóm Klein',p:'{id, (1 2)(3 4), (1 3)(2 4), (1 4)(2 3)}',e:'id',n:'chính nó',tc:[1,0,1,1],o:'Bài 3.8, 2.14',v:'Mọi phần tử khác id có cấp 2. Đẳng cấu với ℤ₂ × ℤ₂.',b:'Nhóm Abel hữu hạn thì xyclic.',x:'V4'},
-{g:'pt',k:'D₈',t:'Đối xứng của hình vuông',p:'hợp thành phép biến hình',e:'phép đồng nhất',n:'phép biến hình ngược',tc:[0,0,1,1],o:'Sách phụ: thầy Khánh chương 1, Brešar 2.6',v:'4 phép quay và 4 phép đối xứng trục.',b:'A ⊲ B và B ⊲ G thì A ⊲ G.',x:'D4'},
-{g:'pt',k:'Q₈',t:'Nhóm quaternion',p:'{±1, ±i, ±j, ±k}, i² = j² = k² = ijk = −1',e:'1',n:'i⁻¹ = −i, …',tc:[0,0,1,1],o:'Sách phụ: Brešar 2.8, Bài 4.13',v:'Có đúng một phần tử cấp 2 là −1.',b:'Mọi nhóm con đều chuẩn tắc thì nhóm Abel.',x:'Q8'},
-{g:'pt',k:'S(X)',t:'Song ánh từ X vào X',p:'hợp thành ánh xạ',e:'id',n:'ánh xạ ngược',tc:['khi X có không quá 2 phần tử','khi X có không quá 2 phần tử','khi X hữu hạn','khi X hữu hạn'],o:'Bài 3.9',v:'Sₙ là trường hợp X = {1, …, n}.'},
-{g:'la',k:'a + b + 1',t:'ℤ với phép cộng lệch',p:'(ℤ, *), a * b = a + b + 1',e:'−1',n:'−2 − a',tc:[1,1,0,0],o:'Bài 2.3(2), 7.14',v:'Đẳng cấu với (ℤ, +) qua a ↦ a + 1.',b:'Nhóm trên tập ℤ thì đơn vị phải là 0.'},
-{g:'la',k:'a · t · b',t:'Nhóm bị dời đơn vị',p:'(G, *), a * b = a·t·b, t cố định',e:'t⁻¹',n:'t⁻¹a⁻¹t⁻¹',tc:['khi G Abel','khi G xyclic','khi G hữu hạn','khi G có tính chất đó'],o:'Bài 2.11',v:'Đẳng cấu với G qua a ↦ a·t.'},
-{g:'la',k:'b · a',t:'Nhóm đối',p:'(G, *), a * b = b·a',e:'e',n:'a⁻¹',tc:['khi G Abel','khi G xyclic','khi G hữu hạn','khi G có tính chất đó'],o:'Bài 2.12, 7.15',v:'Đẳng cấu với G qua g ↦ g⁻¹.'},
-{g:'la',k:'(ac, ad + b)',t:'Phép biến đổi affine của ℝ',p:'cặp (a, b), a ≠ 0, ứng với x ↦ ax + b',e:'(1, 0)',n:'(1/a, −b/a)',tc:[0,0,0,0],o:'Sách phụ: thầy Khánh, Bài tập 1.29',v:'Lấy phép này trước hay sau cho kết quả khác nhau, nên không Abel.'},
-{g:'du',k:'A × B',t:'Tích trực tiếp',p:'nhân từng thành phần',e:'(e_A, e_B)',n:'(a⁻¹, b⁻¹)',tc:['khi A và B Abel','tùy A, B','khi A và B hữu hạn','khi A và B có tính chất đó'],o:'Bài 2.10, 4.8, 4.14',v:'A, B xyclic hữu hạn cấp m, n thì A × B xyclic khi và chỉ khi m, n nguyên tố cùng nhau.'},
-{g:'du',k:'ℤ × ℤ',t:'Lưới điểm nguyên',p:'cộng từng tọa độ',e:'(0, 0)',n:'(−a, −b)',tc:[1,0,0,0],o:'Bài 2.3(3), 4.9(4), 7.19',v:'Không đẳng cấu với ℤ.',b:'Tích trực tiếp hai nhóm xyclic thì xyclic.'},
-{g:'du',k:'G/A',t:'Nhóm thương, A ⊲ G',p:'gA · hA = ghA',e:'A',n:'g⁻¹A',tc:['chắc chắn khi G Abel','chắc chắn khi G xyclic','chắc chắn khi G hữu hạn','tùy G, A'],o:'Định lý 6.7, Ghi chú 6.9',v:'Cần A chuẩn tắc thì phép nhân mới xác định tốt.'},
-{g:'du',k:'ℚ/ℤ',t:'Hữu tỉ chỉ nhớ phần lẻ',p:'cộng các lớp r + ℤ',e:'ℤ',n:'−r + ℤ',tc:[1,0,0,1],o:'Bài 5.6, 6.9, 6.10, 7.17',v:'Với mỗi n có đúng một nhóm con cấp n. Đẳng cấu với U.',b:'Mọi phần tử có cấp hữu hạn thì nhóm hữu hạn.'},
-{g:'du',k:'GLₙ/SLₙ',t:'Ma trận chỉ nhớ định thức',p:'nhân các lớp A·SLₙ(ℝ)',e:'SLₙ(ℝ)',n:'A⁻¹·SLₙ(ℝ)',tc:[1,0,0,0],o:'Ví dụ 6.8, 7.17',v:'Đẳng cấu với ℝ* qua det.',b:'G không Abel thì G/A không Abel.'},
-{g:'du',k:'Aut(G)',t:'Các tự đẳng cấu của G',p:'hợp thành ánh xạ',e:'id',n:'ánh xạ ngược',tc:['tùy G','tùy G','chắc chắn khi G hữu hạn','tùy G'],o:'Bài 7.10, 7.11',v:'Các tự đẳng cấu trong g ↦ aga⁻¹ tạo thành nhóm con Int(G).'},
-{g:'du',k:'Hom(G, H)',t:'Các đồng cấu, G và H Abel',p:'(φ + ψ)(g) = φ(g) + ψ(g)',e:'đồng cấu 0',n:'−φ',tc:[1,'tùy G, H','tùy G, H','tùy G, H'],o:'Bài 7.9',v:'Cần H Abel thì φ + ψ mới là đồng cấu.'}];
-const SN=[
-{k:'(ℕ, +)',o:'Ví dụ 1.2, 1.7',h:2,v:'Có đơn vị 0, nhưng 1 không có phần tử đối trong ℕ.'},
-{k:'(2ℤ, −)',o:'Bài 1.1(2)',h:0,v:'(0 − 0) − 2 = −2, còn 0 − (0 − 2) = 2.'},
-{k:'(ℝ, (a + b)/2)',o:'Bài 1.1(5)',h:0,v:'Với 0, 0, 4: tính trái trước ra 2, tính phải trước ra 1.'},
-{k:'(ℕ, min)',o:'Bài 1.1(6)',h:1,v:'Kết hợp, nhưng đơn vị e phải thỏa e ≥ a với mọi a ∈ ℕ.'},
-{k:'(ℚ, a * b = a)',o:'Bài 1.1(7)',h:1,v:'Mọi phần tử là trung hòa phải, nhưng không có trung hòa trái.'},
-{k:'([0, 1], a + b − ab)',o:'Bài 1.1(8)',h:2,v:'Đơn vị là 0. Với b bất kỳ, 1 * b = 1 nên 1 không có nghịch đảo.'},
-{k:'{(a b; 0 0)}, nhân',o:'Ví dụ 1.7',h:1,v:'Có vô số đơn vị trái (1 m; 0 0) nhưng không có đơn vị phải.'},
-{k:'(𝓜ₙ(ℝ), ·)',o:'Ví dụ 2.3',h:2,v:'Đơn vị là Iₙ, nhưng ma trận suy biến không khả nghịch.'},
-{k:'(ℝ, a³b³)',o:'Bài 2.3(1)',h:0,v:'(2 * 1) * 1 = 8 * 1 = 512, còn 2 * (1 * 1) = 2 * 1 = 8.'},
-{k:'ℤ × ℤ*, (ac + bd, bd)',o:'Bài 2.3(4)',h:0,v:'Với (1,1), (0,1), (0,1): tính trái trước ra (1,1), tính phải trước ra (2,1).'},
-{k:'(ℕ*, ·)',o:'Bài 2.13',h:2,v:'Có luật giản ước hai phía mà vẫn không là nhóm: 2 không có nghịch đảo.'},
-{k:'End(G), G ≠ {e}',o:'Bài 7.10',h:2,v:'Đơn vị là id, nhưng đồng cấu tầm thường không có ánh xạ ngược.'}];
-const TD=['Kết hợp','Đơn vị','Nghịch đảo'];let bm=null,sm=null,sc={},dq=null;
-const opt=(a,t)=>`<option value="">${t}</option>`+a.map(([v,x])=>`<option value="${v}">${x}</option>`).join('');
-$('btLoai').innerHTML=opt(Object.entries(GIAN),'Tất cả');$('btCo').innerHTML=$('btKo').innerHTML=opt(TC.map((x,i)=>[i,x]),'Bất kỳ');
-const nhanTC=x=>x.tc.map((v,i)=>typeof v==='string'?`<span>${TC[i]}: ${v}</span>`:`<span class="c${v}">${v?'':'không '}${v?TC[i]:i===3?'phải '+TC[i]:TC[i]}</span>`).join('');
-function veBTg(foc){const l=$('btLoai').value,c=$('btCo').value,k=$('btKo').value,ds=BT.map((x,i)=>({x,i})).filter(({x})=>(!l||x.g===l)&&(c===''||x.tc[c]===1)&&(k===''||x.tc[k]===0));
- $('btDem').textContent=ds.length?`${ds.length} hiện vật.`:'Không có hiện vật nào. Có thể hai tính chất này kéo theo nhau: thử nghĩ xem vì sao.';
- $('btDs').innerHTML=ds.map(({x,i})=>`<button class="kh" data-i="${i}" aria-expanded="${bm===i}">${ve2(x.k)}<b>${M(x.k)}</b><span>${x.t}</span></button>`+(bm===i?`<div class="the ct"><div class="to">${ve2(x.k)}</div><div><h3>${x.t}</h3><p><b>${M(x.k)}</b> ${x.p}</p><p>Đơn vị: ${M(x.e)}. Nghịch đảo: ${M(x.n)}.</p><div class="tg">${nhanTC(x)}</div><p>${x.v}</p>${x.b?`<p><b>Bác bỏ:</b> "${x.b}"</p>`:''}<p class="lead">Gặp ở: ${x.o}.</p>${x.x?`<button class="btn main gap" data-x="${x.x}">Mở trong Xưởng</button>`:''}</div></div>`:'')).join('');
-if(foc!==undefined)$('btDs').querySelector(`[data-i="${foc}"]`)?.focus({preventScroll:true})}
-$('btLoai').onchange=$('btCo').onchange=$('btKo').onchange=()=>{bm=null;veBTg()};
-$('btDs').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.x){kg=b.dataset.x;gens=[];ve();location.hash='xuong';return}
- const i=+b.dataset.i;if(dq){const x=BT[i],[c,k]=dq,a=x.tc[c],z=x.tc[k];
-  if(typeof a==='string'||typeof z==='string')$('doKq').innerHTML=`<b>${x.k}</b> còn tùy trường hợp. Hãy chọn một nhóm cụ thể.`;
-  else if(a&&!z){$('doKq').innerHTML=`<b>Đúng, ${x.k}.</b> ${x.v}`;dq=null;$('doThoi').hidden=true;$('doDe').textContent='xong. Ra câu khác nhé.'}
-  else $('doKq').innerHTML=`<b>Chưa được, ${x.k}</b> ${!a?`không có tính chất "${TC[c]}"`:`lại có tính chất "${TC[k]}"`}.`;$('doDe').scrollIntoView({block:'center'});return}
- bm=bm===i?null:i;veBTg(i)};
-$('doMoi').onclick=()=>{const q=[];TC.forEach((_,c)=>TC.forEach((_,k)=>{if(c!==k&&BT.some(x=>x.tc[c]===1&&x.tc[k]===0))q.push([c,k])}));let n;do n=rd(q);while(dq&&q.length>1&&n+''===dq+'');dq=n;$('doThoi').hidden=false;bm=null;for(const i of['btLoai','btCo','btKo'])$(i).value='';veBTg();$('doKq').textContent='';$('doDe').textContent=`Chạm một nhóm có tính chất "${TC[n[0]]}" mà không có tính chất "${TC[n[1]]}".`};
-$('doThoi').onclick=()=>{dq=null;$('doThoi').hidden=true;$('doKq').textContent='';$('doDe').textContent='tìm nhanh một nhóm làm phản ví dụ.'};
-function veSN(foc){$('snDs').innerHTML=SN.map((x,i)=>`<button class="kh" data-i="${i}" aria-expanded="${sm===i}"><b>${M(x.k)}</b><span>${sc[i]===x.h?'Hỏng: '+TD[x.h].toLowerCase():'Hỏng ở đâu?'}</span></button>`+(sm===i?`<div class="the ct"><div class="row">${TD.map((t,j)=>`<button class="btn" data-h="${j}" aria-pressed="${sc[i]===j}">${t}</button>`).join('')}</div>${sc[i]===undefined?'':sc[i]===x.h?`<p><b>Đúng.</b> ${M(x.v)}</p><p class="lead">Gặp ở: ${x.o}.</p>`:`<p><b>Chưa đúng.</b> ${sc[i]<x.h?`${TD[sc[i]]} vẫn thỏa. Xét tiên đề sau.`:'Có tiên đề hỏng sớm hơn.'}</p>`}</div>`:'')).join('');if(foc)$('snDs').querySelector(foc)?.focus({preventScroll:true})}
-$('snDs').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.h!==undefined){sc[sm]=+b.dataset.h;veSN(`[data-h="${b.dataset.h}"]`)}else{const i=+b.dataset.i;sm=sm===i?null:i;veSN(`[data-i="${i}"]`)}};
-veBTg();veSN();
-
-/* Ba sách */
-const SACH=[
- ['Tên gọi','Lớp ghép trái gA, lớp ghép phải Ag','Lớp kề trái gH, lớp kề phải Hg','Coset, mặc định là lớp trái aH'],
- ['Khi nào hai lớp bằng nhau','ĐL 5.3: h ∈ gA ⇔ g⁻¹h ∈ A ⇔ hA = gA','ĐL 3.1(b), cùng tiêu chuẩn x⁻¹y ∈ H','Lemma 4.6, cùng tiêu chuẩn a⁻¹b ∈ H'],
- ['Đường tới phân hoạch','Chứng minh trực tiếp ở ĐL 5.5, rồi mới nhận xét về quan hệ tương đương (Ghi chú 5.6)','Đi từ quan hệ tương đương ra phân hoạch (ĐL 3.1)','Chứng minh trực tiếp hai lớp bằng hoặc rời nhau (Lemma 4.7)'],
- ['Lagrange','ĐL 5.9, tr. 43','ĐL 3.7, tr. 59','Theorem 4.9, tr. 132'],
- ['Phần chỉ sách đó có','Lớp ghép của SLₙ trong GLₙ theo định thức (Ví dụ 5.2)','Euler và Fermat nhỏ (3.12); A₄ không có nhóm con cấp 6 (3.17)','Hình ảnh: đường thẳng song song (4.3), đường tròn đồng tâm (4.4)'],
- ['Bài để luyện','Bài 5.1–5.9','3.12 trùng Bài 5.9; 3.27 trùng ý Bài 5.8; 3.29 bỏ giả thiết G hữu hạn ở Bài 5.9; 3.33 là A₄ không có nhóm con cấp 6','4.25 về lớp trái, lớp phải trong S₃; 4.26 trùng ý Bài 5.2; 4.20 và 4.21 gần Bài 5.4']];
-const cot=['','Cô Thủy','Thầy Khánh','Brešar'];
-$('sach').innerHTML=SACH.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${cot[i]}">${c}</td>`).join('')}</tr>`).join('');
-
-/* Phòng viết */
-const B=[[.25,'Có nói K ≤ G và các nhóm đều hữu hạn, để đủ giả thiết dùng Lagrange?'],[.5,'Có áp dụng Lagrange cho cả ba cặp H ≤ G, K ≤ H, K ≤ G?'],[.25,'Có nêu |K| khác 0 trước khi chia hai vế?']];
-$('ds').innerHTML=B.map((b,i)=>`<label for="b${i}"><input type="checkbox" id="b${i}"><span>${b[1]} (${String(b[0]).replace('.',',')} điểm)</span></label>`).join('');
-const cong=()=>{const d=B.reduce((s,b,i)=>s+($('b'+i).checked?b[0]:0),0);$('diem').textContent=`Tự chấm: ${String(d).replace('.',',')} / 1 điểm`};
-$('ds').onchange=cong;$('mo').onclick=()=>{$('barem').hidden=false;$('mo').hidden=true;cong()};
-veNV();ve();veDuong();deMoi();
 /* Lâu đài 3D */
 const theoNguoi=(()=>{
-const BAI=[[1,'Phép toán hai ngôi',11,'kết hợp, giao hoán, phần tử trung hòa, phần tử đối xứng'],[2,'Nhóm',17,'nửa nhóm, vị nhóm, nhóm, hai tiêu chuẩn nhóm'],[3,'Nhóm con',25,'tiêu chuẩn nhóm con, nhóm con sinh bởi một tập hợp'],[4,'Nhóm xyclic. Cấp của một phần tử',32,'lũy thừa nguyên, cấp, phần tử sinh'],[5,'Lớp ghép theo nhóm con',40,'lớp ghép, tập thương, định lý Lagrange'],[6,'Nhóm con chuẩn tắc. Nhóm thương',46,'tiêu chuẩn chuẩn tắc, nhóm thương'],[7,'Đồng cấu nhóm',51,'hạt nhân, ảnh, định lý Noether'],[8,'Vành và vành con',63,'vành, trường, tiêu chuẩn vành con'],[9,'Iđêan và vành thương',71,'iđêan, iđêan sinh bởi một tập, vành thương'],[10,'Đồng cấu vành',79,'hạt nhân, ảnh, định lý Noether cho vành'],[11,'Miền nguyên và trường',86,'ước của 0, trường con, trường các thương']];
-const MO=[5],ld=$('ld');
-function theLD(n){let h;const on=LT.filter(x=>lt[x.id]?.b&&!thuoc(x.id)).length;
- if(n==='bt')h='<h2>Bảo tàng nhóm</h2><p class="gap">38 nhóm trong ví dụ và bài tập, dùng chung cho mọi bài.</p><a class="btn main gap" href="#bao-tang">Vào Bảo tàng</a>';
- else if(n==='tv')h='<h2>Thư viện</h2><p class="gap">Sách cô Thủy, thầy Khánh và Brešar đặt cạnh nhau. Hiện mới có phần đối chiếu cho bài 5.</p><a class="btn main gap" href="#ba-sach">Vào Thư viện</a>';
- else if(n==='dh')h=`<h2>Đồng hồ ôn tập</h2><p class="gap">Bài 5: đang thuộc ${LT.filter(x=>thuoc(x.id)).length}/${LT.length} định nghĩa, định lý. ${on?`Có ${on} mục đến hạn ôn.`:'Chưa có mục nào đến hạn ôn.'}</p><a class="btn main gap" href="#ly-thuyet">Vào Phòng lý thuyết</a>`;
- else if(n){const[,t,tr,nd]=BAI[n-1];h=`<h2>Bài ${n}. ${t}</h2><p class="gap">Sách cô Thủy từ trang ${tr}. Nội dung: ${nd}.</p>`+(MO.includes(n)?'<div class="the5"><a href="#xuong"><b>1. Xưởng</b>Nghịch với lớp ghép</a><a href="#duong-di"><b>2. Đường đi</b>Chứng minh Lagrange</a><a href="#ban-tinh"><b>3. Bàn tính</b>Máy chấm từng phần tử</a><a href="#ly-thuyet"><b>4. Lý thuyết</b>Điền khuyết, phát biểu trọn</a><a href="#phong-viet"><b>5. Phòng viết</b>Viết và tự chấm</a></div>':'<p class="gap"><b>Phòng còn khóa.</b> Bài này đang được dựng. Mở bài nào thì huy hiệu và phòng của bài đó sáng đèn.</p>')}
- else h='<h2>Chào mừng tới lâu đài</h2><p class="gap">Dưới sảnh có Bảo tàng, Thư viện và Đồng hồ ôn tập lớn trên chiếu nghỉ cầu thang. Lên nữa là tầng 1 với 11 phòng, mỗi phòng một bài, đi vòng quanh sảnh theo chiều kim đồng hồ. Bài 5 đang mở, ở trước ô kính màu bên trái.</p>';
+const MO=BAI.map(b=>b[0]),ld=$('ld');
+function theLD(n){theLD.n=n;let h;const tat=moiLT(),on=tat.filter(denHan).length,o5=(n,t,m)=>['xuong','duong-di','ban-tinh','ly-thuyet','phong-viet'].map((q,i)=>`<a href="#${q}-${n}"><b>${i+1}. ${TENP[q]}</b>${m[i]}</a>`).join('');
+ if(n==='bt')h=`<h2>Bảo tàng</h2><p class="gap">Khu nhóm có ${BT.length} hiện vật, khu vành và trường có ${VB.length} hiện vật, lấy từ ví dụ và bài tập.</p><a class="btn main gap" href="#bao-tang">Vào Bảo tàng</a>`;
+ else if(n==='tv')h=`<h2>Thư viện</h2><p class="gap">Sách cô Thủy, thầy Khánh và Brešar đặt cạnh nhau, theo từng bài.</p><a class="btn main gap" href="#ba-sach-${bai}">Vào Thư viện</a>`;
+ else if(n==='dh')h=`<h2>Đồng hồ ôn tập</h2><p class="gap">Đang thuộc ${tat.filter(x=>thuoc(x.id)).length}/${tat.length} định nghĩa, định lý của cả 11 bài. ${on?`Có ${on} mục đến hạn ôn.`:'Chưa có mục nào đến hạn ôn.'}</p><a class="btn main gap" href="#ly-thuyet">Vào Phòng lý thuyết</a>`;
+ else if(n){const[,t,,nd]=BAI[n-1],b=CTDS[n];h=`<h2>Bài ${n}. ${t}</h2><p class="gap">Sách cô Thủy ${soTrang(n)}. Nội dung: ${nd}.</p><div class="the5">${o5(n,t,[b.xuong.ten,b.duong.length+' chứng minh',b.bt.length+' loại câu',`thuộc ${b.lt.filter(x=>thuoc(x.id)).length}/${b.lt.length} mục`,b.viet.length+' đề có barem'])}</div>`}
+ else h='<h2>Chào mừng tới lâu đài</h2><p class="gap">Dưới sảnh có Bảo tàng, Thư viện và Đồng hồ ôn tập lớn trên chiếu nghỉ cầu thang. Lên nữa là tầng 1 với 11 phòng, mỗi phòng một bài, đi vòng quanh sảnh theo chiều kim đồng hồ. Cả 11 phòng đều mở.</p>';
  $('ldThe').innerHTML=h}
 $('ldDi').innerHTML=BAI.map(([n,t])=>`<button class="btn" data-n="${n}" aria-label="Bài ${n}: ${t}">${n}</button>`).join('')+[['bt','Bảo tàng'],['tv','Thư viện'],['dh','Đồng hồ']].map(([n,t])=>`<button class="btn" data-n="${n}">${t}</button>`).join('');
 let toi=n=>theLD(n);$('ldDi').onclick=e=>{const n=e.target.dataset.n;if(n)toi(+n||n)};theLD();
@@ -449,7 +169,7 @@ const TEN=['Phép toán','Nhóm','Nhóm con','Nhóm xyclic','Lớp ghép','Nhóm
 const KHIEN='<svg viewBox="0 0 40 48" aria-hidden="true"><path class="k1" d="M20 1C14 5 8 6 2 5v20c0 11 8 17 18 22 10-5 18-11 18-22V5C32 6 26 5 20 1z"/><path class="k2" d="M20 5C15 8 10 9 6 8.6V25c0 8.5 6 13.5 14 17.6C28 38.5 34 33.5 34 25V8.6C30 9 25 8 20 5z"/></svg>';
 const hh=[];for(const k in NOI){const n=+k,b=document.createElement('button');b.type='button';b.tabIndex=-1;b.dataset.n=k;b.className='hh '+(n?MO.includes(n)?'dang-mo':'khoa':'sanh');b.innerHTML=n?KHIEN+`<b>${n}</b><i>${TEN[n-1]}</i>`:{bt:'Bảo tàng',tv:'Thư viện',dh:'Đồng hồ ôn tập'}[k];b.setAttribute('aria-label',n?`Bài ${n}: ${BAI[n-1][1]}${MO.includes(n)?'':' (còn khóa)'}`:b.textContent);b.hidden=true;ld.append(b);hh.push([b,NOI[k][0]])}
 [['Nhóm',[-11.3,6.6,11.3]],['Thương và đồng cấu',[0,16.5,13.9]],['Vành và trường',[11.3,6.6,11.3]]].forEach(([t,p])=>{const b=document.createElement('span');b.className='hh canh';b.textContent=t;b.hidden=true;ld.append(b);hh.push([b,p])});
-const bang=n=>{const[t,l]=n==='bt'?['Bảo tàng nhóm',[['bao-tang','Vào Bảo tàng']]]:n==='tv'?['Thư viện',[['ba-sach','Vào Thư viện']]]:n==='dh'?['Đồng hồ ôn tập',[['ly-thuyet','Vào Phòng lý thuyết']]]:[`Bài ${n}. ${BAI[n-1][1]}`,MO.includes(n)?[['xuong','Xưởng'],['duong-di','Đường đi'],['ban-tinh','Bàn tính'],['ly-thuyet','Lý thuyết'],['phong-viet','Phòng viết']]:[]];
+const bang=n=>{const[t,l]=n==='bt'?['Bảo tàng',[['bao-tang','Vào Bảo tàng']]]:n==='tv'?['Thư viện',[['ba-sach-'+bai,'Vào Thư viện']]]:n==='dh'?['Đồng hồ ôn tập',[['ly-thuyet','Vào Phòng lý thuyết']]]:[`Bài ${n}. ${BAI[n-1][1]}`,Object.entries(TENP).map(([h,c])=>[h+'-'+n,c])];
  $('ldO').innerHTML=`<b>${t}</b>`+(l.length?`<div>${l.map(([h,c])=>`<a href="#${h}">${c}</a>`).join('')}</div>`:'Phòng còn khóa, bài này đang được dựng.')+'<button type="button" aria-label="Đóng">×</button>';$('ldO').hidden=false};
 $('ldO').onclick=e=>{if(e.target.tagName==='BUTTON')$('ldO').hidden=true};
 const danhDau=n=>{$('ldDi').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.n===String(n)));hh.forEach(([b])=>b.classList.toggle('chon',b.dataset.n===String(n)))};
@@ -604,10 +324,12 @@ const ve=t=>{requestAnimationFrame(ve);if(!sanSang||$('lau-dai').hidden||documen
  nv.visible=Math.hypot(may[0][0]-N.x,may[0][1]-N.y,may[0][2]-N.z-1.2)>(dang==='sanh'?0:dang==='dh'?4.2:2.3);datMay();if(LUAS[0])LUAS[0].value=H()*dpr/(2*may[2]);gl.render(sc,cam);ld.classList.toggle('xa',W()<760);
  const an=dang!=='sanh'||chang.length>0,c0=chieu([N.x,N.y,N.z+.9]),c1=chieu([N.x,N.y,N.z+1.9]);hh.forEach(([b,p])=>{const q=an?null:chieu(p);if(b.hidden!==an)b.hidden=an;if(q)b.style.transform=`translate(${q[0].toFixed(1)}px,${q[1].toFixed(1)}px) translate(-50%,${b.dataset.n>0?-100:-50}%)`;if(q&&b.classList.contains('sanh')){const o=Math.abs(q[0]-c0[0])<b.offsetWidth/2+12&&Math.abs(q[1]-c0[1])<c0[1]-c1[1]+14?'.25':'';if(b.style.opacity!==o)b.style.opacity=o}})};
 let da=0;const vao=()=>{if(!W())return;coCo();if(!da){da=1;dung().then(()=>{coCo();sanSang=1;$('ldT').hidden=true;ld.dataset.xong=1}).catch(e=>{console.error(e);$('ldT').textContent='Không tải được mô hình lâu đài. Bạn vẫn chọn phòng được bằng các nút bên dưới.'})}};
-new ResizeObserver(vao).observe(ld);if(nho.o3)danhDau(o_dau);requestAnimationFrame(ve);return vao})();
+new ResizeObserver(vao).observe(ld);if(nho.o3)danhDau(o_dau);requestAnimationFrame(ve);return()=>{theLD(theLD.n);vao()}})();
 /* Mỗi lần hiện một phòng, theo #tên trên địa chỉ */
-const PHONG=[...document.querySelectorAll('section[id]')],vaoPhong=()=>{let h=location.hash.slice(1);if(!PHONG.some(p=>p.id===h))h='lau-dai';PHONG.forEach(p=>p.hidden=p.id!==h);document.querySelectorAll('nav a').forEach(a=>{const n=a.hash.slice(1)===h;n?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(n)a.scrollIntoView({block:'nearest',inline:'center'})});scrollTo(0,0);if(h==='lau-dai')theoNguoi()};
-addEventListener('hashchange',vaoPhong);vaoPhong();
+const PHONG=[...document.querySelectorAll('section[id]')],vaoPhong=()=>{let[,h,n]=location.hash.slice(1).match(/^(.*?)(?:-(\d+))?$/);if(!PHONG.some(p=>p.id===h))h='lau-dai';
+ if(+n&&+n!==bai)datBai(+n);else if(h==='xuong'&&moNhom)veXuong();
+ PHONG.forEach(p=>p.hidden=p.id!==h);document.querySelectorAll('nav a').forEach(a=>{const c=a.hash.slice(1)===h;c?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(c)a.scrollIntoView({block:'nearest',inline:'center'})});scrollTo(0,0);if(h==='lau-dai'){theoNguoi()}};
+datBai(bai);addEventListener('hashchange',vaoPhong);vaoPhong();
 }
 </script>
 </body>
