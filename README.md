@@ -17,6 +17,7 @@ Trang tải mô hình bằng `fetch`, nên phải mở qua máy chủ web (GitHu
 - `bai/chung.js`: nhóm hữu hạn, hình vẽ, tiện ích; `bai/xuong.js`: 11 xưởng; `bai/phong.js`: luật chơi các phòng; `bai/baotang.js`: hiện vật trong Bảo tàng
 - `loi-giai-bai-tap.pdf`: lời giải 140 bài tập, chưa được thẩm định toàn bộ. Nếu làm lại tệp này, sửa số trang `LGT` trong `bai/phong.js`
 - `bai-tap-bo-sung.pdf`: 110 bài tập bổ sung (10 bài mỗi mục, ba mức) và 10 đề luyện thi 90 phút có thang điểm, kèm lời giải, chưa được thẩm định toàn bộ. Nếu làm lại tệp này, sửa số trang `BST`, `BSG`, `BSD` trong `bai/phong.js`
+- `loi-giai-de-thi.pdf`: 10 đề thi các năm, lời giải và bảng thống kê dạng câu hỏi
 - `bai/bosung.js`: đề viết, loại câu và câu đúng sai bổ sung, nối vào `bai/b01.js` … `bai/b11.js`
 - `lau-dai.json`, `anh-sang.webp`: mô hình lâu đài và ánh sáng tính sẵn
 - Các tệp `.webp` còn lại: bề mặt đá, gỗ, thảm, kính màu, vẽ bằng mã
