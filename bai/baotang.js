@@ -47,7 +47,7 @@ const TC=['Abel','xyclic','hữu hạn','mọi phần tử có cấp hữu hạn
 const GIAN={so:'Nhóm số',mt:'Nhóm ma trận',pt:'Phép thế và đối xứng',la:'Phép toán lạ',du:'Dựng từ nhóm khác'};
 const BT=[
 {g:'so',k:'ℤ',t:'Số nguyên',p:'(ℤ, +)',e:'0',n:'−a',tc:[1,1,0,0],o:'Ví dụ 2.3, 4.7, Ghi chú 4.17',v:'Mọi nhóm con đều có dạng mℤ. Mọi nhóm xyclic vô hạn đều đẳng cấu với ℤ.',b:'Nhóm xyclic thì hữu hạn.'},
-{g:'so',k:'ℚ',t:'Số hữu tỉ, cộng',p:'(ℚ, +)',e:'0',n:'−a',tc:[1,0,0,0],o:'Ví dụ 2.3, Bài 4.9, 4.15, 7.19',v:'Nhóm con sinh bởi hữu hạn phần tử thì xyclic, nhưng cả ℚ thì không.',b:'Mọi nhóm con hữu hạn sinh đều xyclic thì cả nhóm xyclic.'},
+{g:'so',k:'ℚ',t:'Số hữu tỉ, cộng',p:'(ℚ, +)',e:'0',n:'−a',tc:[1,0,0,0],o:'Ví dụ 2.3, Bài 4.9, 4.15, 7.19',v:'Nhóm con sinh bởi hữu hạn phần tử thì xyclic, nhưng cả ℚ thì không.',b:'Mọi nhóm con sinh bởi một tập hữu hạn đều xyclic thì cả nhóm xyclic.'},
 {g:'so',k:'ℝ, ℂ',t:'Số thực, số phức, cộng',p:'(ℝ, +) và (ℂ, +)',e:'0',n:'−a',tc:[1,0,0,0],o:'Ví dụ 2.3, 7.2',v:'(ℝ, +) đẳng cấu với (ℝ⁺, ·) nhưng không đẳng cấu với (ℝ*, ·).'},
 {g:'so',k:'ℚ*, ℝ*, ℂ*',t:'Số khác 0, nhân',p:'phép nhân số',e:'1',n:'1/a',tc:[1,0,0,0],o:'Ví dụ 2.3, 5.7, Bài 4.3, 4.9',v:'Trong ℝ*, −1 có cấp 2 còn 2 có cấp vô hạn.'},
 {g:'so',k:'ℝ⁺',t:'Số thực dương, nhân',p:'(ℝ⁺, ·)',e:'1',n:'1/a',tc:[1,0,0,0],o:'Ví dụ 5.7, Bài 7.16, 7.17',v:'Đẳng cấu với (ℝ, +) qua x ↦ 2ˣ. Có chỉ số 2 trong ℝ*.'},
@@ -69,21 +69,21 @@ const BT=[
 {g:'pt',k:'S₃',t:'Phép thế bậc 3',p:'hợp thành ánh xạ',e:'id',n:'ánh xạ ngược',tc:[0,0,1,1],o:'Ví dụ 1.4, 5.2, 6.2',v:'Nhóm không Abel có cấp nhỏ nhất.',b:'Mọi nhóm con đều chuẩn tắc.',x:'S3'},
 {g:'pt',k:'Sₙ',t:'Nhóm hoán vị bậc n, n ≥ 3',p:'hợp thành ánh xạ',e:'id',n:'ánh xạ ngược',tc:[0,0,1,1],o:'Ví dụ 2.3, Bài 3.7, 4.4, 6.1',v:'Có n! phần tử. Vòng xích độ dài k có cấp k.'},
 {g:'pt',k:'A₄',t:'Phép thế chẵn bậc 4',p:'hợp thành ánh xạ',e:'id',n:'ánh xạ ngược',tc:[0,0,1,1],o:'Bài 2.9, 3.6',v:'Có 12 phần tử.',b:'d là ước của |G| thì G có nhóm con cấp d: ở đây không có nhóm con cấp 6.',x:'A4'},
-{g:'pt',k:'V₄',t:'Nhóm Klein',p:'{id, (1 2)(3 4), (1 3)(2 4), (1 4)(2 3)}',e:'id',n:'chính nó',tc:[1,0,1,1],o:'Bài 3.8, 2.14',v:'Mọi phần tử khác id có cấp 2. Đẳng cấu với ℤ₂ × ℤ₂.',b:'Nhóm Abel hữu hạn thì xyclic.',x:'V4'},
+{g:'pt',k:'V₄',t:'Nhóm V₄ (nhóm Klein)',p:'{id, (1 2)(3 4), (1 3)(2 4), (1 4)(2 3)}',e:'id',n:'chính nó',tc:[1,0,1,1],o:'Bài 3.8, 2.14',v:'Mọi phần tử khác id có cấp 2. Đẳng cấu với ℤ₂ × ℤ₂.',b:'Nhóm Abel hữu hạn thì xyclic.',x:'V4'},
 {g:'pt',k:'D₈',t:'Đối xứng của hình vuông',p:'hợp thành phép biến hình',e:'phép đồng nhất',n:'phép biến hình ngược',tc:[0,0,1,1],o:'Nhóm nhị diện D₈',v:'4 phép quay và 4 phép đối xứng trục.',b:'A ⊲ B và B ⊲ G thì A ⊲ G.',x:'D4'},
 {g:'pt',k:'Q₈',t:'Nhóm quaternion',p:'{±1, ±i, ±j, ±k}, i² = j² = k² = ijk = −1',e:'1',n:'i⁻¹ = −i, …',tc:[0,0,1,1],o:'Nhóm quaternion Q₈',v:'Có đúng một phần tử cấp 2 là −1.',b:'Mọi nhóm con đều chuẩn tắc thì nhóm Abel.',x:'Q8'},
 {g:'pt',k:'S(X)',t:'Song ánh từ X vào X',p:'hợp thành ánh xạ',e:'id',n:'ánh xạ ngược',tc:['khi X có không quá 2 phần tử','khi X có không quá 2 phần tử','khi X hữu hạn','khi X hữu hạn'],o:'Bài 3.9',v:'Sₙ là trường hợp X = {1, …, n}.'},
 {g:'la',k:'a + b + 1',t:'ℤ với phép cộng lệch',p:'(ℤ, *), a * b = a + b + 1',e:'−1',n:'−2 − a',tc:[1,1,0,0],o:'Bài 2.3(2), 7.14',v:'Đẳng cấu với (ℤ, +) qua a ↦ a + 1.',b:'Nhóm trên tập ℤ thì đơn vị phải là 0.'},
 {g:'la',k:'a · t · b',t:'Nhóm bị dời đơn vị',p:'(G, *), a * b = a·t·b, t cố định',e:'t⁻¹',n:'t⁻¹a⁻¹t⁻¹',tc:['khi G Abel','khi G xyclic','khi G hữu hạn','khi G có tính chất đó'],o:'Bài 2.11',v:'Đẳng cấu với G qua a ↦ a·t.'},
-{g:'la',k:'b · a',t:'Nhóm đối',p:'(G, *), a * b = b·a',e:'e',n:'a⁻¹',tc:['khi G Abel','khi G xyclic','khi G hữu hạn','khi G có tính chất đó'],o:'Bài 2.12, 7.15',v:'Đẳng cấu với G qua g ↦ g⁻¹.'},
-{g:'la',k:'(ac, ad + b)',t:'Phép biến đổi affine của ℝ',p:'cặp (a, b), a ≠ 0, ứng với x ↦ ax + b',e:'(1, 0)',n:'(1/a, −b/a)',tc:[0,0,0,0],o:'Nhóm các hàm bậc nhất x ↦ ax + b, a ≠ 0',v:'Lấy phép này trước hay sau cho kết quả khác nhau, nên không Abel.'},
+{g:'la',k:'b · a',t:'Phép nhân đảo thứ tự',p:'(G, *), a * b = b·a',e:'e',n:'a⁻¹',tc:['khi G Abel','khi G xyclic','khi G hữu hạn','khi G có tính chất đó'],o:'Bài 2.12, 7.15',v:'Đẳng cấu với G qua g ↦ g⁻¹.'},
+{g:'la',k:'(ac, ad + b)',t:'Các hàm bậc nhất trên ℝ',p:'cặp (a, b), a ≠ 0, ứng với x ↦ ax + b',e:'(1, 0)',n:'(1/a, −b/a)',tc:[0,0,0,0],o:'Nhóm các hàm bậc nhất x ↦ ax + b, a ≠ 0',v:'Lấy phép này trước hay sau cho kết quả khác nhau, nên không Abel.'},
 {g:'du',k:'A × B',t:'Tích trực tiếp',p:'nhân từng thành phần',e:'(e_A, e_B)',n:'(a⁻¹, b⁻¹)',tc:['khi A và B Abel','tùy A, B','khi A và B hữu hạn','khi A và B có tính chất đó'],o:'Bài 2.10, 4.8, 4.14',v:'A, B xyclic hữu hạn cấp m, n thì A × B xyclic khi và chỉ khi m, n nguyên tố cùng nhau.'},
 {g:'du',k:'ℤ × ℤ',t:'Lưới điểm nguyên',p:'cộng từng tọa độ',e:'(0, 0)',n:'(−a, −b)',tc:[1,0,0,0],o:'Bài 2.3(3), 4.9(4), 7.19',v:'Không đẳng cấu với ℤ.',b:'Tích trực tiếp hai nhóm xyclic thì xyclic.'},
-{g:'du',k:'G/A',t:'Nhóm thương, A ⊲ G',p:'gA · hA = ghA',e:'A',n:'g⁻¹A',tc:['chắc chắn khi G Abel','chắc chắn khi G xyclic','chắc chắn khi G hữu hạn','tùy G, A'],o:'Định lý 6.7, Ghi chú 6.9',v:'Cần A chuẩn tắc thì phép nhân mới xác định tốt.'},
+{g:'du',k:'G/A',t:'Nhóm thương, A ⊲ G',p:'gA · hA = ghA',e:'A',n:'g⁻¹A',tc:['chắc chắn khi G Abel','chắc chắn khi G xyclic','chắc chắn khi G hữu hạn','tùy G, A'],o:'Định lý 6.7, Ghi chú 6.9',v:'Cần A chuẩn tắc thì quy tắc nhân mới là phép toán hai ngôi.'},
 {g:'du',k:'ℚ/ℤ',t:'Hữu tỉ chỉ nhớ phần lẻ',p:'cộng các lớp r + ℤ',e:'ℤ',n:'−r + ℤ',tc:[1,0,0,1],o:'Bài 5.6, 6.9, 6.10, 7.17',v:'Với mỗi n có đúng một nhóm con cấp n. Đẳng cấu với U.',b:'Mọi phần tử có cấp hữu hạn thì nhóm hữu hạn.'},
 {g:'du',k:'GLₙ/SLₙ',t:'Ma trận chỉ nhớ định thức',p:'nhân các lớp A·SLₙ(ℝ)',e:'SLₙ(ℝ)',n:'A⁻¹·SLₙ(ℝ)',tc:[1,0,0,0],o:'Ví dụ 6.8, 7.17',v:'Đẳng cấu với ℝ* qua det.',b:'G không Abel thì G/A không Abel.'},
 {g:'du',k:'Aut(G)',t:'Các tự đẳng cấu của G',p:'hợp thành ánh xạ',e:'id',n:'ánh xạ ngược',tc:['tùy G','tùy G','chắc chắn khi G hữu hạn','tùy G'],o:'Bài 7.10, 7.11',v:'Các tự đẳng cấu trong g ↦ aga⁻¹ tạo thành nhóm con Int(G).'},
-{g:'du',k:'Hom(G, H)',t:'Các đồng cấu, G và H Abel',p:'(φ + ψ)(g) = φ(g) + ψ(g)',e:'đồng cấu 0',n:'−φ',tc:[1,'tùy G, H','tùy G, H','tùy G, H'],o:'Bài 7.9',v:'Cần H Abel thì φ + ψ mới là đồng cấu.'}];
+{g:'du',k:'Hom(G, H)',t:'Các đồng cấu, G và H Abel',p:'(φ + ψ)(g) = φ(g) + ψ(g)',e:'đồng cấu tầm thường',n:'−φ',tc:[1,'tùy G, H','tùy G, H','tùy G, H'],o:'Bài 7.9',v:'Cần H Abel thì φ + ψ mới là đồng cấu.'}];
 const SN=[
 {k:'(ℕ, +)',o:'Ví dụ 1.2, 1.7',h:2,v:'Có đơn vị 0, nhưng 1 không có phần tử đối trong ℕ.'},
 {k:'(2ℤ, −)',o:'Bài 1.1(2)',h:0,v:'(0 − 0) − 2 = −2, còn 0 − (0 − 2) = 2.'},
@@ -95,7 +95,7 @@ const SN=[
 {k:'(𝓜ₙ(ℝ), ·)',o:'Ví dụ 2.3',h:2,v:'Đơn vị là Iₙ, nhưng ma trận suy biến không khả nghịch.'},
 {k:'(ℝ, a³b³)',o:'Bài 2.3(1)',h:0,v:'(2 * 1) * 1 = 8 * 1 = 512, còn 2 * (1 * 1) = 2 * 1 = 8.'},
 {k:'ℤ × ℤ*, (ac + bd, bd)',o:'Bài 2.3(4)',h:0,v:'Với (1,1), (0,1), (0,1): tính trái trước ra (1,1), tính phải trước ra (2,1).'},
-{k:'(ℕ*, ·)',o:'Bài 2.13',h:2,v:'Có luật giản ước hai phía mà vẫn không là nhóm: 2 không có nghịch đảo.'},
+{k:'(ℕ*, ·)',o:'Bài 2.13',h:2,v:'Có luật giản ước trái và phải mà vẫn không là nhóm: 2 không có nghịch đảo.'},
 {k:'End(G), G ≠ {e}',o:'Bài 7.10',h:2,v:'Đơn vị là id, nhưng đồng cấu tầm thường không có ánh xạ ngược.'}];
 const TD=['Kết hợp','Đơn vị','Nghịch đảo'];
 /* ---------- Gian vành và trường ---------- */
@@ -135,8 +135,8 @@ const VB=[
 {g:'so',h:'q2',k:'ℚ[√2]',t:'Thêm √2 vào ℚ',p:'{a + b√2 | a, b ∈ ℚ}',e:'1',u:'mọi phần tử khác 0, (a + b√2)⁻¹ = (a − b√2)/(a² − 2b²)',i:'chỉ có {0} và cả trường',tc:[1,1,1,1,0],o:'Bài 8.2, 10.6, 10.7, 11.1, 11.2',v:'Chỉ có hai trường con là ℚ và chính nó. Không đẳng cấu với ℚ[√3].'},
 {g:'so',h:'qp',k:'ℚₚ',t:'Mẫu không chia hết cho p',p:'các phân số a/b với p nguyên tố, p ∤ b',e:'1',u:'các a/b với p ∤ a và p ∤ b',i:'ví dụ ⟨p⟩ gồm các a/b với p | a',tc:[1,1,1,0,0],o:'Bài 8.10, 9.1(6)',v:'Vành con của ℚ, không là iđêan của ℚ. Trường các thương là ℚ.'},
 {g:'so',h:'qi',k:'ℚ[i]',t:'Số phức hữu tỉ',p:'{a + bi | a, b ∈ ℚ}',e:'1',u:'mọi phần tử khác 0',i:'chỉ có {0} và cả trường',tc:[1,1,1,1,0],o:'Bài 11.15',v:'Là trường các thương của ℤ[i].'},
-{g:'so',h:'q4',k:'ℚ[⁴√2]',t:'Bốn thành phần',p:'{a + b⁴√2 + c√2 + d⁴√8 | a, b, c, d ∈ ℚ}',e:'1',u:'mọi phần tử khác 0',i:'chỉ có {0} và cả trường',tc:[1,1,1,1,0],o:'Bài 11.1(2)',v:'Phải có số hạng ⁴√8 = ⁴√2·√2 thì tập mới đóng với phép nhân. Bản in của đề thiếu số hạng này.'},
-{g:'mt',h:'m',k:'𝓜ₙ(ℝ)',t:'Ma trận vuông, n ≥ 2',p:'cộng, nhân ma trận',e:'Iₙ',u:'GLₙ(ℝ)',i:'chỉ có {0} và cả vành, nhưng có iđêan một phía khác',tc:[0,1,0,0,0],o:'Ví dụ 8.4, 9.4, Bài 8.11, 9.12',v:'Là vành đơn.',b:'Vành chỉ có hai iđêan thì là trường.'},
+{g:'so',h:'q4',k:'ℚ[⁴√2]',t:'Bốn thành phần',p:'{a + b⁴√2 + c√2 + d⁴√8 | a, b, c, d ∈ ℚ}',e:'1',u:'mọi phần tử khác 0',i:'chỉ có {0} và cả trường',tc:[1,1,1,1,0],o:'Bài 11.1(2)',v:'Phải có hạng tử ⁴√8 = ⁴√2·√2 thì tập mới ổn định với phép nhân.'},
+{g:'mt',h:'m',k:'𝓜ₙ(ℝ)',t:'Ma trận vuông, n ≥ 2',p:'cộng, nhân ma trận',e:'Iₙ',u:'GLₙ(ℝ)',i:'chỉ có {0} và cả vành, nhưng có iđêan trái, iđêan phải khác',tc:[0,1,0,0,0],o:'Ví dụ 8.4, 9.4, Bài 8.11, 9.12',v:'Là vành đơn.',b:'Vành chỉ có hai iđêan thì là trường.'},
 {g:'mt',h:'mc',k:'(a −b; b a)',t:'ℂ viết bằng ma trận',p:'a, b ∈ ℝ',e:'I₂',u:'mọi ma trận khác 0',i:'chỉ có {0} và cả trường',tc:[1,1,1,1,0],o:'Ví dụ 8.12, 10.3, Ghi chú 10.11',v:'(a −b; b a) ↦ a + bi là đẳng cấu. Số i ứng với (0 −1; 1 0).'},
 {g:'mt',h:'mch',k:'(a 0; 0 b)',t:'Ma trận chéo',p:'a, b ∈ ℝ',e:'I₂',u:'khi a ≠ 0 và b ≠ 0',i:'ví dụ các (a 0; 0 0)',tc:[1,1,0,0,0],o:'Ví dụ 8.12, 11.3, Bài 10.4',v:'(1 0; 0 0)·(0 0; 0 1) = 0. Đẳng cấu với ℝ × ℝ.'},
 {g:'mt',h:'m2',k:'(a b; 2b a)',t:'ℚ[√2] viết bằng ma trận',p:'a, b ∈ ℚ',e:'I₂',u:'mọi ma trận khác 0',i:'chỉ có {0} và cả trường',tc:[1,1,1,1,0],o:'Bài 8.3(1), 10.3(5), 10.4',v:'Định thức a² − 2b² khác 0 vì √2 vô tỉ.'},
@@ -145,11 +145,11 @@ const VB=[
 {g:'mt',h:'m3',k:'(a b; −2b a)',t:'ℤ[i√2] viết bằng ma trận',p:'a, b ∈ ℤ',e:'I₂',u:'±I₂',i:'ví dụ ⟨2I₂⟩',tc:[1,1,1,0,0],o:'Bài 8.3(4), 10.4, 11.15',v:'Định thức a² + 2b² chỉ bằng 0 khi ma trận bằng 0.'},
 {g:'mt',h:'bep',k:'(a a; a a)',t:'Trường toàn ma trận suy biến',p:'a ∈ ℚ',e:'ứng với a = 1/2',u:'mọi ma trận khác 0',i:'chỉ có {0} và cả trường',tc:[1,1,1,1,0],o:'Bài 8.3(6), 9.2, 10.4',v:'Đẳng cấu với ℚ, ma trận ứng với a ↦ 2a.',b:'Vành con có đơn vị thì phải dùng chung đơn vị với vành lớn.'},
 {g:'mt',h:'m0',k:'(a b; 0 0)',t:'Chỉ có đơn vị trái',p:'a, b ∈ ℝ',e:'không có, dù (1 m; 0 0) đều là đơn vị trái',u:'không xét',i:'là iđêan phải của 𝓜₂(ℝ)',tc:[0,0,0,0,0],o:'Ví dụ 1.7, 9.4',v:'Không là iđêan trái của 𝓜₂(ℝ).'},
-{g:'du',h:'la',k:'(R, ⊕, ∘)',t:'Đổi chỗ 0 và 1',p:'x ⊕ y = x + y − 1, x ∘ y = x + y − xy, R có đơn vị',e:'0 (phần tử không là 1)',u:'các x với 1 − x khả nghịch trong R',i:'các 1 − A với A là iđêan của R',tc:['khi R giao hoán',1,'khi R là miền nguyên','khi R là trường','khi R hữu hạn'],o:'Bài 8.5, 10.5',v:'Đẳng cấu với R qua x ↦ 1 − x.'},
+{g:'du',h:'la',k:'(R, ⊕, ∘)',t:'Đổi chỗ 0 và 1',p:'x ⊕ y = x + y − 1, x ∘ y = x + y − xy, R có đơn vị',e:'0 (còn phần tử 0 của vành này là 1)',u:'các x với 1 − x khả nghịch trong R',i:'các 1 − A với A là iđêan của R',tc:['khi R giao hoán',1,'khi R là miền nguyên','khi R là trường','khi R hữu hạn'],o:'Bài 8.5, 10.5',v:'Đẳng cấu với R qua x ↦ 1 − x.'},
 {g:'du',h:'rs',k:'R × S',t:'Tích trực tiếp, R và S khác {0}',p:'cộng, nhân từng thành phần',e:'(1, 1) khi R và S có đơn vị',u:'các (r, s) với r, s khả nghịch',i:'ví dụ {(r, 0)}',tc:['khi R và S giao hoán','khi R và S có đơn vị',0,0,'khi R và S hữu hạn'],o:'Bài 8.6, 10.6',v:'(r, 0)(0, s) = (0, 0) nên không bao giờ là miền nguyên.',b:'Tích của hai trường là trường.'},
 {g:'du',h:'g2',k:'ℤ[i]/⟨2⟩',t:'Bốn lớp, có phần tử lũy linh',p:'nhân các lớp z + ⟨2⟩',e:'1 + ⟨2⟩',u:'các lớp của 1 và i',i:'{0}, ⟨1 + i⟩, cả vành',tc:[1,1,0,0,1],o:'Bài 9.10, 11.10',v:'(1 + i)² = 2i thuộc ⟨2⟩.',b:'Vành thương của một miền nguyên là miền nguyên.',x:'9'},
 {g:'du',h:'g3',k:'ℤ[i]/⟨3⟩',t:'Trường có 9 phần tử',p:'nhân các lớp z + ⟨3⟩',e:'1 + ⟨3⟩',u:'cả 8 lớp khác 0',i:'chỉ có {0} và cả trường',tc:[1,1,1,1,1],o:'Bài 9.10, 11.10',v:'Miền nguyên hữu hạn nên là trường.',b:'Trường hữu hạn thì phải có số phần tử là số nguyên tố.',x:'9'},
-{g:'du',h:'ra',k:'R/A',t:'Vành thương, A ⊲ R',p:'(r + A)(s + A) = rs + A',e:'1 + A khi R có đơn vị',u:'tùy R, A',i:'tùy R, A',tc:['chắc chắn khi R giao hoán','chắc chắn khi R có đơn vị','khi A nguyên tố (R giao hoán, có đơn vị)','khi A tối đại (R giao hoán, có đơn vị)','chắc chắn khi R hữu hạn'],o:'Định lý 9.14, Bài 11.12, 11.13',v:'Cần A là iđêan hai phía thì phép nhân mới xác định tốt.'},
+{g:'du',h:'ra',k:'R/A',t:'Vành thương, A ⊲ R',p:'(r + A)(s + A) = rs + A',e:'1 + A khi R có đơn vị',u:'tùy R, A',i:'tùy R, A',tc:['chắc chắn khi R giao hoán','chắc chắn khi R có đơn vị','khi A nguyên tố (R giao hoán, có đơn vị)','khi A tối đại (R giao hoán, có đơn vị)','chắc chắn khi R hữu hạn'],o:'Định lý 9.14, Bài 11.12, 11.13',v:'Cần A là iđêan thì quy tắc nhân mới là phép toán hai ngôi.'},
 {g:'du',h:'fr',k:'Các r/s, s ≠ 0',t:'Trường các thương của miền nguyên R',p:'(r, s) ~ (x, y) khi ry = xs',e:'1/1',u:'các r/s với r ≠ 0',i:'chỉ có {0} và cả trường',tc:[1,1,1,1,'khi R hữu hạn'],o:'Định lý 11.13, Bài 11.14–11.16',v:'Mỗi phần tử là một lớp các cặp, vẽ ra là một đường thẳng qua gốc.',x:'11'},
 {g:'du',h:'tam',k:'C(R)',t:'Tâm của vành',p:'{a ∈ R | ar = ra với mọi r ∈ R}',e:'1 khi R có đơn vị',u:'tùy R',i:'tùy R',tc:[1,'chắc chắn khi R có đơn vị','tùy R','tùy R','chắc chắn khi R hữu hạn'],o:'Bài 8.8',v:'Là vành con của R, nói chung không là iđêan: tâm của 𝓜₂(ℝ) gồm các (a 0; 0 a).'}];
 /* Suýt là iđêan: h = 0 không là vành con, 1 chỉ là vành con, 2 chỉ là iđêan một phía */
@@ -161,14 +161,14 @@ const VSN=[
 {k:'3ℤ trong ℂ',o:'Bài 9.1(5)',h:1,v:'(1/2)·3 = 3/2 ∉ 3ℤ.'},
 {k:'{(0 a; 0 b)} trong 𝓜₂(ℝ)',o:'Ví dụ 9.4',h:2,v:'Là iđêan trái. Nhân bên phải thì hỏng: (0 1; 0 0)·(0 0; 1 0) = (1 0; 0 0).'},
 {k:'{(a b; 0 0)} trong 𝓜₂(ℝ)',o:'Ví dụ 9.4',h:2,v:'Là iđêan phải. Nhân bên trái thì hỏng: (0 0; 1 0)·(1 0; 0 0) = (0 0; 1 0).'},
-{k:'{(a a; a a), a ∈ ℚ} trong 𝓜₂(ℝ)',o:'Bài 9.2(1)',h:1,v:'(1 0; 0 0)·(1 1; 1 1) = (1 1; 0 0), còn (1 1; 1 1)·(1 0; 0 0) = (1 0; 1 0): hỏng cả hai phía.'},
+{k:'{(a a; a a), a ∈ ℚ} trong 𝓜₂(ℝ)',o:'Bài 9.2(1)',h:1,v:'(1 0; 0 0)·(1 1; 1 1) = (1 1; 0 0), còn (1 1; 1 1)·(1 0; 0 0) = (1 0; 1 0): hỏng cả hút trái lẫn hút phải.'},
 {k:'GLₙ(ℝ) trong 𝓜ₙ(ℝ)',o:'Bài 8.11',h:0,v:'Iₙ − Iₙ = 0 không khả nghịch.'},
 {k:'ℚₚ trong ℚ',o:'Bài 9.1(6)',h:1,v:'Chứa 1 mà khác ℚ nên không là iđêan (Mệnh đề 9.5).'},
 {k:'{(a 0; 0 a), a ∈ ℝ} trong 𝓜₂(ℝ)',o:'Bài 8.8',h:1,v:'Đây là tâm của 𝓜₂(ℝ). (1 0; 0 0)·(1 0; 0 1) ra ngoài tập.'},
 {k:'2ℤ ∪ 3ℤ trong ℤ',o:'Mục 9',h:0,v:'3 − 2 = 1 không thuộc tập.'}];
 /* ---------- Máy chung cho hai khu ---------- */
 const KHU={n:{ten:'Bảo tàng nhóm',lead:'Các nhóm được dựng trong ví dụ và bài tập, dùng chung cho bài 1 đến bài 7. Với nhóm ma trận, hình vẽ cho thấy ma trận biến hình vuông nét đứt thành hình nào. Chạm một hiện vật để xem.',ds:BT,tc:TC,gian:GIAN,sn:SN,td:TD,snT:'Suýt là nhóm',snL:'Xét lần lượt kết hợp, đơn vị, nghịch đảo. Tiên đề nào hỏng đầu tiên?',mot:'nhóm',nut:'Hỏng ở đâu?',hinh:x=>TRANH[x.k]},
-v:{ten:'Bảo tàng vành và trường',lead:'Các vành trong ví dụ và bài tập, dùng chung cho bài 8 đến bài 11. Miền nguyên ở đây là vành giao hoán, có đơn vị khác 0, không có ước của 0.',ds:VB,tc:VTC,gian:VGIAN,sn:VSN,td:['Không là vành con','Chỉ là vành con','Chỉ là iđêan một phía'],snT:'Suýt là iđêan',snL:'Mỗi tập này dừng ở nấc nào trên đường thành iđêan?',mot:'vành',nut:'Dừng ở đâu?',hinh:x=>TRANHV[x.h]}};
+v:{ten:'Bảo tàng vành và trường',lead:'Các vành trong ví dụ và bài tập, dùng chung cho bài 8 đến bài 11. Miền nguyên ở đây là vành giao hoán, có đơn vị khác 0, không có ước của 0.',ds:VB,tc:VTC,gian:VGIAN,sn:VSN,td:['Không là vành con','Chỉ là vành con','Chỉ là iđêan trái hoặc phải'],snT:'Suýt là iđêan',snL:'Mỗi tập này dừng ở nấc nào trên đường thành iđêan?',mot:'vành',nut:'Dừng ở đâu?',hinh:x=>TRANHV[x.h]}};
 let kh_='n',K=KHU.n,bm=null,sm=null,sc={},dq=null;
 const ve2=x=>`<svg viewBox="0 0 160 110" aria-hidden="true">${K.hinh(x)?.()??''}</svg>`;
 const opt=(a,t)=>`<option value="">${t}</option>`+a.map(([v,x])=>`<option value="${v}">${x}</option>`).join('');
